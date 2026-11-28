@@ -1,23 +1,23 @@
 {
- "date": "2026-11-21",
+ "date": "2026-11-28",
  "items": [
+  {
+   "name": "Dycom",
+   "ticker": "DY",
+   "action": "keep_watching",
+   "layer": "networking",
+   "status": "watch",
+   "verdict": "ממשיכים לעקוב",
+   "why": "מובילה במכ\"ם (29 אזכורים, 9 מחסור), אבל חלק הדאטה-סנטרים בהכנסות לא אומת"
+  },
   {
    "name": "Comfort Systems",
    "ticker": "FIX",
    "action": "keep_watching",
    "layer": "power_equipment",
    "status": "watch",
-   "verdict": "עוד לא: חסר נתון מאומת על חלק הדאטה-סנטרים",
-   "why": "backlog שיא ושפת מחסור (6 ב-30 יום), אבל לא אימתתי חשיפה של 25% ומעלה"
-  },
-  {
-   "name": "Cerebras",
-   "ticker": "CBRS",
-   "action": "keep_watching",
-   "layer": "compute",
-   "status": "watch",
-   "verdict": "נכשלת בכלל 200 ימי המסחר",
-   "why": "הונפקה במאי 2026; 22 אזכורים ב-30 יום"
+   "verdict": "ממשיכים לעקוב",
+   "why": "backlog שיא והכנסות +54% לפי כותרות; חשיפת דאטה-סנטר לא אומתה"
   },
   {
    "name": "TTM Technologies",
@@ -25,8 +25,8 @@
    "action": "keep_watching",
    "layer": "servers",
    "status": "watch",
-   "verdict": "מועמדת לבדיקה בגלל מחסור ה-PCB",
-   "why": "הזמנות PCB של עד 30 חודשים (TechRadar, 12.11); חשיפה ושווי עוד לא נבדקו"
+   "verdict": "לבדיקה",
+   "why": "מחסור PCB ומצעים (ציוד FC-BGA 30 חודשים); מספרים לא נבדקו"
   }
  ]
 }
