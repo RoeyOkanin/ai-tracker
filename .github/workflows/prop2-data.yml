@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        sym: [YF, XAUUSD, EURUSD, USDJPY, GBPUSD, AUDUSD, XAGUSD, DEUIDXEUR, JPNIDXJPY, USATECHIDXUSD, USA500IDXUSD, GBRIDXGBP, LIGHTCMDUSD]
+        sym: [YF1H]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

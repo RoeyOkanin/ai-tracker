@@ -82,6 +82,14 @@ if __name__ == "__main__":
     arg = sys.argv[1]
     if arg == "YF":
         yfdaily()
+    elif arg == "YF1H":
+        import yfinance as yf
+        for t in ["^N225", "GC=F", "NQ=F", "^GDAXI", "NKD=F"]:
+            x = yf.download(t, interval="1h", period="730d", progress=False, auto_adjust=False)
+            if isinstance(x.columns, pd.MultiIndex):
+                x.columns = x.columns.get_level_values(0)
+            x.to_csv(OUT / f"yf1h_{t.replace('^','').replace('=F','F')}.csv.gz")
+            print(t, len(x), x.index[0] if len(x) else None)
     else:
         x = day(arg, dt.date(2025, 3, 5))
         print("probe", arg, None if x is None else (len(x), x.head(2).to_dict("records")), flush=True)
