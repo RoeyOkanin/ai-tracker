@@ -1,0 +1,35 @@
+Second prop strategy research (29.11.2026). Yardstick: daily P&L of EA v2.04 logic (scripts/prop2/v204_daily.py,
+2016-2026, $10/pt, avg $27.8K/yr, Sharpe 1.45). Daily-level FTMO 2-Step sim (scripts/prop2/dsim.py): v2.04 $10 alone
+= pass-within-12m 68%, fail 22%, funded (80% split, $8 + buffer scaling) $15.1K/yr (matches trade-level sim 72% / $15.5K).
+Each candidate scaled to v2.04's daily sd. "corr" = daily P&L correlation with v2.04. IS 2016-21, OOS 2022-26.
+
+REJECTED
+- Intraday noise-band momentum elsewhere: DAX (Sh 0.3-0.4), gold London (-0.3), gold Tokyo (-1.0),
+  Nikkei (0.6-0.9 on 2016-21 Dukascopy, but 0.0 / -0.1 on 2024-26 yfinance 1h = dead OOS).
+- Single-asset trend (MA cross, 3/6/12m TSMOM, vol-targeted) on GLD, USO, QQQ, SPY, IWM: Sh -0.7..0.55, OOS ~0.
+- Overnight long QQQ/SPY/IWM/DIA after CFD financing: OOS negative.
+- IBS long/short and short side; DAX/FTSE/EURUSD/bonds IBS: negative over 1999-2026.
+
+WINNER: daily IBS mean reversion (buy weak closes, hold one day), long only
+Rule: at 15:55 NY, IBS = (price - day low)/(day high - day low). If IBS < 0.25 and not Friday -> buy, exit next day 15:55.
+Two legs: US100 (QQQ 15:55 bars) and gold (GC=F daily). Cost 0.045%/trade (spread + 1 night financing), stress 2x.
+- QQQ IBS: Sh 1.06 (IS 1.48, OOS 0.63), corr +0.11, 11/11 years positive; thresholds 0.1-0.3 all ~1.0.
+  Long history ^NDX: 1999-07 0.58, 2008-15 0.99, 2016-21 1.48, 2022-26 0.50-0.67.
+- Gold IBS: Sh 0.65 (IS 0.50, OOS 0.82), corr +0.05. GC=F 1999-07 0.70, 08-15 0.17, 16-21 0.47, 22-26 0.98.
+- Basket: Sh 1.22 (OOS 0.93), corr +0.12, ~89 trades/yr, every year positive ($3.7K..$35K/yr at 70K notional per leg).
+- On v2.04's worst 5% days the basket averages -$109 (v2.04 -$2,053).
+
+PROP SIM (FTMO 2-Step 100K)                      pass 12m  fail  median days  funded $/yr
+v2.04 $10 alone                                     68%     22%     122        15.1K
+v2.04 $8 alone                                      69%      8%     169        11.6K
+v2.04 $8 + IBS 70K each leg                         87%      7%     104        18.6K
+  same, 2x costs                                    84%     10%     108        16.9K
+2022-26 only: v2.04 $10                             81%     19%     102        15.4K
+2022-26 only: v2.04 $8 + IBS 70K                    95%      1%     103        17.7K   (2x costs: 92% / 2% / 16.0K)
+
+CAVEATS
+- Daily-level sim (no intraday excursion of the overnight leg); gold uses futures settlement, not CFD bars.
+- QQQ IBS is weaker since 2022 (2024 slightly negative); the gain is mostly lower failure, not more profit.
+- FTMO Standard funded: no positions over the weekend (handled: no Friday entries). The5ers: weekend allowed.
+- v2.04 guards and target stop read account equity/balance: running a second EA on the same account needs a review
+  of those (v2.04 position logic already filters by symbol + magic).
