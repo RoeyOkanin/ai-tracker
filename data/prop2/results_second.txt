@@ -33,3 +33,9 @@ CAVEATS
 - FTMO Standard funded: no positions over the weekend (handled: no Friday entries). The5ers: weekend allowed.
 - v2.04 guards and target stop read account equity/balance: running a second EA on the same account needs a review
   of those (v2.04 position logic already filters by symbol + magic).
+
+CORRECTION 29.11 (t14_gold_cfd.py): gold IBS with an EA-implementable day (Dukascopy XAUUSD CFD, range 18:00 NY ->
+15:45 bar, entry at that close, exit next day) = Sh 0.11 (th 0.25), 0.07-0.27 other thresholds, vs GC=F daily 0.92 on
+the same dates. The GC=F edge came from the futures daily bar timing. GOLD LEG DROPPED.
+US100 leg only (V $8 + QQQ IBS 100K notional): pass 12m 82%, fail 8%, funded $18.2K/yr; 2022-26: 83% / 4% / $15.5K.
+At 70K: 81% / 5.5% / $16.3K. Every year positive (worst 2019 +$5.9K at 100K).
