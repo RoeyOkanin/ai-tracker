@@ -39,3 +39,12 @@ CORRECTION 29.11 (t14_gold_cfd.py): gold IBS with an EA-implementable day (Dukas
 the same dates. The GC=F edge came from the futures daily bar timing. GOLD LEG DROPPED.
 US100 leg only (V $8 + QQQ IBS 100K notional): pass 12m 82%, fail 8%, funded $18.2K/yr; 2022-26: 83% / 4% / $15.5K.
 At 70K: 81% / 5.5% / $16.3K. Every year positive (worst 2019 +$5.9K at 100K).
+
+CORRECTION 2 29.11 (t15_exit.py, t16_delay.py): timing. The IBS reading needs the full RTH day incl. the 16:00 close
+(range/close through 15:55: Sh 0.88, OOS 0.37). An EA can read it at 16:00 and enter a few minutes later on the CFD
+(US100.cash trades until 17:00 NY). Entry 16:05/16:10/16:15/16:30 -> Sh 0.95-0.97, OOS 0.52-0.58 (robust to delay).
+Exit at next open (09:35/10:00) is much worse (0.2-0.6). Implementable spec: entry 16:05, exit next day 16:10.
+FTMO sim (V $8 + IBS 70K):  pass 80%, fail 4.5%, median 141 d, funded $15.6K  (2x cost: 76% / 6.9% / $14.8K)
+           2022-26:         pass 82.5%, fail 1.8%, funded $14.3K   vs V $10 alone 81% / 19% / $15.4K
+           IBS 100K:        pass 79%, fail 10.9%, funded $17.2K
+=> Benefit = much lower failure risk at about the same income, not more income.
