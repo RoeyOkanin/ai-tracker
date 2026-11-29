@@ -10,7 +10,12 @@
 //|  * 16:05: buy if IBS < IbsMax, today is a full session and the   |
 //|    next calendar day is a full session too (so never Friday, no  |
 //|    weekend or holiday holding, nothing before an early close).   |
-//|  * Exit: next session day at 16:10.                              |
+//|  * Exit: next session day at 16:10. If that day is a signal day  |
+//|    again, the position is sold at 16:05 and bought again at once |
+//|    (a new trade with its own stop): the loss or gain is realized |
+//|    in today's FTMO day, so tomorrow's daily limit starts fresh   |
+//|    and the other EA keeps its stop room (holding it on would     |
+//|    carry today's floating loss into tomorrow's daily limit).     |
 //|  * Size: Notional / price (constant notional), funded buffer     |
 //|    scaling like v2.04.                                           |
 //| Shared risk with IntradayMomentum on the same account:           |
@@ -18,12 +23,32 @@
 //|    of initial, or <= max-loss floor + 0.5%: close and no entry   |
 //|    that NY day. Both EAs check every second, so the guard works  |
 //|    for the whole account.                                        |
-//|  * Server-side stop never allows more than the room left to the  |
-//|    daily guard and the floor, AFTER subtracting what every other |
-//|    open position can still lose down to its own stop. Checked    |
-//|    again every minute (new FTMO day, other EA's entries): the    |
-//|    stop is only ever tightened.                                  |
-//|  * Profit target: same rule as v2.04 (close at target, stop).    |
+//|  * Server-side stop: at most MaxStopPct below the entry, and     |
+//|    never more loss than the room left to the daily guard and the |
+//|    floor AFTER subtracting what every other open position can    |
+//|    still lose down to its own stop. Re-checked at once when the  |
+//|    balance, the number of positions or another stop changes (the |
+//|    other EA opened, closed, slipped past its stop or moved it),  |
+//|    and every minute: tightened at any time (never more than $1   |
+//|    over the shared room); widened back toward MaxStopPct (new    |
+//|    FTMO day after a bad day) only outside 09:25-16:05 NY, when   |
+//|    IntradayMomentum never opens a position, so both never size a |
+//|    stop on the same room at the same moment.                     |
+//|  * Overnight swap is charged at the rollover (server midnight,   |
+//|    17:00 NY) while the CFD is closed and no stop can be moved:   |
+//|    until then the stop keeps SwapReservePct of the position      |
+//|    value (0.10% = 3 nights at 12%/yr) of the room for it.        |
+//|  * IntradayMomentum has priority: it publishes the stop it would  |
+//|    have alone (global variable SHARED_<login>_WANTSL_<magic>),   |
+//|    and this EA counts the other position with that stop. So its  |
+//|    own stop is tightened (or the position closed) at once to     |
+//|    leave the other EA the room it would have alone; that stop    |
+//|    then widens into the freed room.                              |
+//|  * FTMO day start = balance at 00:00 CE(S)T (FTMO 2-Step rule,   |
+//|    floating P/L does not move it).                               |
+//|  * Profit target: same rule as v2.04, but "done" only once the   |
+//|    whole account is flat (the other EA's close can still move    |
+//|    the balance).                                                 |
 //|  * Separate magic number, own request budget (200/day).          |
 //| v1.00 (2026-11-29): first version.                               |
 //+------------------------------------------------------------------+
@@ -43,6 +68,7 @@ input int    InpEntryLastHHMM   = 1620;   // no entry after this NY time (retrie
 input int    InpExitHHMM        = 1610;   // NY time to sell on the next session day
 input double InpMaxStopPct      = 4.0;    // server-side stop at most this % below entry (gap backstop)
 input double InpMinStopPct      = 1.0;    // no entry if the room to FTMO limits allows a stop tighter than this %
+input double InpSwapReservePct  = 0.10;   // room kept for the overnight swap until it is charged (% of the position value; 0.10 = 3 nights at 12%/yr)
 //--- account / FTMO limits (same values as IntradayMomentum)
 input double InpInitialBalance  = 100000; // account starting balance
 input double InpMaxLossPct      = 10.0;   // FTMO max loss % of initial (floor)
@@ -99,8 +125,13 @@ int      g_reqCount      = 0;
 bool     g_reqWarned     = false;
 int      g_entryDoneDay  = 0;     // NY day whose entry decision is final (taken, skipped or given up)
 datetime g_lastOpenTry   = 0;
+int      g_sessLogDay    = 0;     // "session incomplete" is logged once per day
 datetime g_dupLogAt      = 0;
 datetime g_lastRiskCheck = 0;
+double   g_lastRoomBal   = 0;     // balance, number of positions and other stops at the last stop check:
+int      g_lastRoomNPos  = -1;    // a change triggers the next check at once
+double   g_lastRoomSig   = 0;
+datetime g_noRoomLogAt   = 0;     // "no room" is logged at most every 30 s while the close is retried
 int      g_extraDays[];
 bool     g_ready         = false; // account loaded after a (re)start, see AccountReady()
 datetime g_readySince    = 0;     // local time since when connection, login and balance look valid
@@ -314,6 +345,14 @@ void GvSave(string what, double v)
    GlobalVariableSet(GvName(what), v);
    GlobalVariablesFlush();
   }
+
+double GvGet(string what, double def)
+  {
+   string n = GvName(what);
+   if(!GlobalVariableCheck(n)) return def;
+   return GlobalVariableGet(n);
+  }
+
 //+------------------------------------------------------------------+
 //| positions and requests                                           |
 //+------------------------------------------------------------------+
@@ -419,84 +458,6 @@ double NormalizeLots(double lots)
   }
 
 //+------------------------------------------------------------------+
-//| shared risk                                                      |
-//+------------------------------------------------------------------+
-// What every OTHER open position on the account (other EAs, manual trades) can still lose from the current
-// price down to its server-side stop. A position without a stop counts with InpMaxStopPct of its notional.
-double OtherRisk()
-  {
-   double risk = 0;
-   for(int i = PositionsTotal() - 1; i >= 0; i--)
-     {
-      ulong tk = PositionGetTicket(i);
-      if(tk == 0) continue;
-      string sym = PositionGetString(POSITION_SYMBOL);
-      if(sym == _Symbol && PositionGetInteger(POSITION_MAGIC) == InpMagic) continue;
-      double vol = PositionGetDouble(POSITION_VOLUME);
-      double sl = PositionGetDouble(POSITION_SL);
-      double cur = PositionGetDouble(POSITION_PRICE_CURRENT);
-      double mpp = MoneyPerPointPerLot(sym);
-      if(mpp <= 0) mpp = 1.0;
-      bool buy = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY;
-      double dist;
-      if(sl > 0) dist = buy ? cur - sl : sl - cur;
-      else dist = cur * InpMaxStopPct / 100.0;
-      risk += MathMax(0.0, dist) * vol * mpp;
-     }
-   return risk;
-  }
-
-// $ this account may still lose before the daily guard (+0.25%) or the floor (+0.25%), net of other positions' risk
-double RoomLeft()
-  {
-   double eq = AccountInfoDouble(ACCOUNT_EQUITY);
-   double floorBal = InpInitialBalance * (1.0 - InpMaxLossPct / 100.0);
-   double room = eq - (g_anchor - (InpDailyGuardPct + 0.25) / 100.0 * InpInitialBalance);
-   room = MathMin(room, eq - (floorBal + 0.0025 * InpInitialBalance));
-   return room - OtherRisk();
-  }
-
-// own position: never more loss to its stop than the room left (new FTMO day, other EA entered). Only tightens.
-void CheckOwnStop()
-  {
-   ulong tk = 0;
-   if(OwnPositions(tk) != 1) return;
-   if(!PositionSelectByTicket(tk)) return;
-   double vol = PositionGetDouble(POSITION_VOLUME);
-   double sl = PositionGetDouble(POSITION_SL);
-   double tp = PositionGetDouble(POSITION_TP);
-   double bid = SymbolInfoDouble(_Symbol, SYMBOL_BID);
-   double mpp = MoneyPerPointPerLot(_Symbol);
-   if(vol <= 0 || bid <= 0 || mpp <= 0) return;
-   double eq = AccountInfoDouble(ACCOUNT_EQUITY);
-   // room computed with this position at its current value (it is part of equity)
-   double room = RoomLeft();
-   double maxDist = room / (vol * mpp);
-   double cur = (sl > 0) ? bid - sl : 1e18;
-   if(cur <= maxDist + 0.5 * SymbolInfoDouble(_Symbol, SYMBOL_POINT)) return;
-   int digits = (int)SymbolInfoInteger(_Symbol, SYMBOL_DIGITS);
-   if(maxDist <= 0)
-     {
-      PrintFormat("[IBS] no room left to FTMO limits (equity %.2f, day start %.2f, other risk %.2f): closing", eq, g_anchor, OtherRisk());
-      CloseAllSafe("no room");
-      return;
-     }
-   double nsl = NormalizeDouble(bid - maxDist, digits);
-   if(sl > 0 && nsl <= sl) return;
-   if(!ReqBudget()) return;
-   g_reqCount++;
-   if(trade.PositionModify(tk, nsl, tp))
-      PrintFormat("[IBS] stop tightened %.2f -> %.2f (room %.2f, other risk %.2f)", sl, nsl, room, OtherRisk());
-   else
-     {
-      uint rc = trade.ResultRetcode();
-      if(ClientSideReject(rc)) g_reqCount--;
-      PrintFormat("[IBS] stop modify failed: %u %s", rc, trade.ResultRetcodeDescription());
-      if(rc == RC_INVALID_STOPS) CloseAllSafe("stop too close");   // the price is already at/below the needed stop
-     }
-  }
-
-//+------------------------------------------------------------------+
 //| FTMO day-start balance (same as IntradayMomentum)                |
 //+------------------------------------------------------------------+
 double ClosedSincePragueMidnight(datetime srv)
@@ -561,6 +522,156 @@ void DetectOffset()
   }
 
 //+------------------------------------------------------------------+
+//| shared risk with the other EA on this account                    |
+//+------------------------------------------------------------------+
+// The stop another EA's position would have alone on the account, as that EA publishes it (IntradayMomentum
+// v2.05: SHARED_<login>_WANTSL_<magic> for the position SHARED_<login>_WANTTK_<magic>), 0 = none published.
+string SharedGv(string what, long magic) { return "SHARED_" + IntegerToString(AccountInfoInteger(ACCOUNT_LOGIN)) + "_" + what + "_" + IntegerToString(magic); }
+double WantedStop(ulong tk, long magic)
+  {
+   string ntk = SharedGv("WANTTK", magic), nsl = SharedGv("WANTSL", magic);
+   if(!GlobalVariableCheck(ntk) || !GlobalVariableCheck(nsl)) return 0;
+   if((ulong)GlobalVariableGet(ntk) != tk) return 0;
+   return GlobalVariableGet(nsl);
+  }
+
+// What every OTHER open position on the account (other EAs, manual trades) can still lose from the current
+// price down to its server-side stop, or down to the wider stop its EA wants (priority: room is made for it).
+// A position without a stop counts with InpMaxStopPct of its notional.
+double OtherRisk()
+  {
+   double risk = 0;
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong tk = PositionGetTicket(i);
+      if(tk == 0) continue;
+      string sym = PositionGetString(POSITION_SYMBOL);
+      long magic = PositionGetInteger(POSITION_MAGIC);
+      if(sym == _Symbol && magic == InpMagic) continue;
+      double vol = PositionGetDouble(POSITION_VOLUME);
+      double sl = PositionGetDouble(POSITION_SL);
+      double cur = PositionGetDouble(POSITION_PRICE_CURRENT);
+      double mpp = MoneyPerPointPerLot(sym);
+      if(mpp <= 0) mpp = 1.0;
+      bool buy = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY;
+      double dist;
+      if(sl > 0) dist = buy ? cur - sl : sl - cur;
+      else dist = cur * InpMaxStopPct / 100.0;
+      double want = WantedStop(tk, magic);
+      if(want > 0) dist = MathMax(dist, buy ? cur - want : want - cur);
+      risk += MathMax(0.0, dist) * vol * mpp;
+     }
+   return risk;
+  }
+
+// Changes when another position on the account opens, closes, changes volume or moves its stop.
+double OtherStopSig()
+  {
+   double sig = 0;
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      ulong tk = PositionGetTicket(i);
+      if(tk == 0) continue;
+      long magic = PositionGetInteger(POSITION_MAGIC);
+      if(PositionGetString(POSITION_SYMBOL) == _Symbol && magic == InpMagic) continue;
+      sig += (double)(tk % 1000003) * 1.0e-3 + PositionGetDouble(POSITION_SL) * 7.0 + PositionGetDouble(POSITION_VOLUME) * 13.0
+             + WantedStop(tk, magic) * 3.0;
+     }
+   return sig;
+  }
+
+// Equity from the deal history: FTMO day-start balance + today's closed deals + open P/L. Right after a close
+// the terminal can still show the balance from before it; the stop room never uses more than this.
+double SafeEquity()
+  {
+   double eq = AccountInfoDouble(ACCOUNT_EQUITY);
+   if(g_anchor <= 0) return eq;
+   double open = 0;
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+     {
+      if(PositionGetTicket(i) == 0) continue;
+      open += PositionGetDouble(POSITION_PROFIT) + PositionGetDouble(POSITION_SWAP);
+     }
+   double eqHist = g_anchor + ClosedSincePragueMidnight(TimeTradeServer()) + open;
+   return MathMin(eq, eqHist);
+  }
+
+// $ the account may still lose before the daily guard + 0.25% (day start - 4.75% of initial) or the floor + 0.25%,
+// after what the other open positions can still lose down to their stops
+double RoomLeft()
+  {
+   double eq = SafeEquity();
+   double floorBal = InpInitialBalance * (1.0 - InpMaxLossPct / 100.0);
+   double room = eq - (g_anchor - (InpDailyGuardPct + 0.25) / 100.0 * InpInitialBalance);
+   room = MathMin(room, eq - (floorBal + 0.0025 * InpInitialBalance));
+   return room - OtherRisk();
+  }
+
+// Keeps this EA's server-side stop where a new entry would put it: InpMaxStopPct below the entry price, or
+// tighter if the room left (after the other positions' risk) is smaller. The level does not move with the price
+// (the position's own P/L is in the equity and in the distance to the stop alike); it changes at a new FTMO day,
+// when the other EA opens or closes, with swap. Until its first rollover (server midnight) the room keeps
+// InpSwapReservePct of the position value for the swap. Tightened at any time. Widened back toward the cap only outside
+// 09:25-16:05 NY: IntradayMomentum never opens a position then, so the two never size a stop on the same room.
+void CheckOwnStop(int nowMin)
+  {
+   ulong tk = 0;
+   if(OwnPositions(tk) != 1) return;
+   if(!PositionSelectByTicket(tk)) return;
+   double vol = PositionGetDouble(POSITION_VOLUME);
+   double sl = PositionGetDouble(POSITION_SL);
+   double tp = PositionGetDouble(POSITION_TP);
+   double openPx = PositionGetDouble(POSITION_PRICE_OPEN);
+   datetime opened = (datetime)PositionGetInteger(POSITION_TIME);
+   double bid = SymbolInfoDouble(_Symbol, SYMBOL_BID);
+   double mpp = MoneyPerPointPerLot(_Symbol);
+   double tick = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_SIZE);
+   if(tick <= 0) tick = SymbolInfoDouble(_Symbol, SYMBOL_POINT);
+   if(vol <= 0 || bid <= 0 || mpp <= 0 || openPx <= 0 || tick <= 0) return;
+   double room = RoomLeft();
+   datetime srvNow = TimeTradeServer();
+   if(opened >= srvNow - srvNow % 86400) room -= InpSwapReservePct / 100.0 * vol * openPx * mpp;   // its first swap is still to come
+   double target = MathMax(openPx * (1.0 - InpMaxStopPct / 100.0), bid - room / (vol * mpp));
+   int digits = (int)SymbolInfoInteger(_Symbol, SYMBOL_DIGITS);
+   target = NormalizeDouble(MathCeil(target / tick - 1e-6) * tick, digits);   // rounded up: never looser than allowed
+   bool tighten = (sl <= 0 || (target - sl) * vol * mpp > 1.0);   // more than $1 over the shared room
+   bool widen = (sl > 0 && sl > target + 0.0005 * bid && (nowMin < 9 * 60 + 25 || nowMin >= 16 * 60 + 5));
+   if(!tighten && !widen) return;
+   double minDist = MathMax((double)SymbolInfoInteger(_Symbol, SYMBOL_TRADE_STOPS_LEVEL) * SymbolInfoDouble(_Symbol, SYMBOL_POINT), tick);
+   if(target >= bid - minDist)
+     {
+      if(!tighten) return;
+      datetime nowS = TimeTradeServer();
+      if(nowS - g_noRoomLogAt >= 30)
+        {
+         g_noRoomLogAt = nowS;
+         PrintFormat("[IBS] no room left to FTMO limits (room %.2f, day start %.2f, other positions %.2f with the stops their EAs want): closing", room, g_anchor, OtherRisk());
+        }
+      if(!CloseAllSafe("no room")) g_lastRiskCheck = 0;   // again on the next heartbeat (the close backoff applies)
+      return;
+     }
+   if(!ReqBudget()) return;
+   g_reqCount++;
+   if(trade.PositionModify(tk, target, tp))
+     {
+      g_waitTick = false;
+      PrintFormat("[IBS] stop %s %.2f -> %.2f (room %.2f, other positions %.2f with the stops their EAs want)", tighten ? "tightened" : "widened", sl, target, room, OtherRisk());
+     }
+   else
+     {
+      uint rc = trade.ResultRetcode();
+      if(ClientSideReject(rc)) g_reqCount--;
+      PrintFormat("[IBS] stop modify failed: %u %s", rc, trade.ResultRetcodeDescription());
+      if(rc == RC_INVALID_STOPS && tighten) { if(!CloseAllSafe("stop too close")) g_lastRiskCheck = 0; }   // the price is already at the needed stop
+      else
+        {
+         if(rc == RC_MARKET_CLOSED || rc == RC_TRADE_DISABLED || ClientSideReject(rc)) g_waitTick = true;   // and on a tick only
+         g_lastRiskCheck = TimeTradeServer() - 50;                                                           // again in 10 s
+        }
+     }
+  }
+
+//+------------------------------------------------------------------+
 //| strategy                                                         |
 //+------------------------------------------------------------------+
 // did this EA already open a position on NY day `key`? (deal history: survives restarts)
@@ -604,7 +715,12 @@ bool SessionStats(int key, double &hi, double &lo, double &cl)
      }
    if(!first || !last || cnt < 70)
      {
-      PrintFormat("[IBS] session %d incomplete in the M5 history (%d bars, 09:30 %s, 15:55 %s)", key, cnt, first ? "yes" : "no", last ? "yes" : "no");
+      if(g_sessLogDay != key)
+        {
+         g_sessLogDay = key;
+         PrintFormat("[IBS] session %d incomplete in the M5 history (%d bars, 09:30 %s, 15:55 %s): trying again every 10 s until %d",
+                     key, cnt, first ? "yes" : "no", last ? "yes" : "no", InpEntryLastHHMM);
+        }
       return false;
      }
    return hi > lo && cl > 0;
@@ -646,8 +762,10 @@ int TryEntry(int key, datetime nyNow)
          if(lots <= 0) return -1;
         }
      }
-   // server-side stop: at most InpMaxStopPct below, and never more loss than the room left (net of other positions)
-   double room = RoomLeft();
+   // server-side stop: at most InpMaxStopPct below, and never more loss than the room left (net of other positions).
+   // The swap is charged at the rollover (server midnight, 17:00 NY) while the market is closed and the stop cannot be
+   // moved: until then the stop leaves InpSwapReservePct of the position value for it.
+   double room = RoomLeft() - InpSwapReservePct / 100.0 * lots * ask * mpp;
    double dist = MathMin(ask * InpMaxStopPct / 100.0, room / (lots * mpp));
    if(dist < ask * InpMinStopPct / 100.0)
      {
@@ -662,7 +780,6 @@ int TryEntry(int key, datetime nyNow)
      }
    int digits = (int)SymbolInfoInteger(_Symbol, SYMBOL_DIGITS);
    double sl = NormalizeDouble(ask - dist, digits);
-   g_lastOpenTry = TimeTradeServer();
    g_reqCount++;
    bool ok = trade.Buy(lots, _Symbol, 0, sl, 0, "IBS long");
    uint rc = trade.ResultRetcode();
@@ -674,7 +791,9 @@ int TryEntry(int key, datetime nyNow)
      }
    if(ClientSideReject(rc)) g_reqCount--;
    PrintFormat("[IBS] open failed: %u %s", rc, trade.ResultRetcodeDescription());
-   if(rc == RC_REQUOTE || rc == RC_REJECT || rc == RC_INVALID_PRICE || rc == RC_PRICE_CHANGED || rc == RC_PRICE_OFF || ClientSideReject(rc))
+   // retry (every 10 s until InpEntryLastHHMM) only when the answer says the order was certainly NOT executed
+   if(rc == RC_REQUOTE || rc == RC_REJECT || rc == RC_INVALID_PRICE || rc == RC_PRICE_CHANGED || rc == RC_PRICE_OFF ||
+      rc == RC_MARKET_CLOSED || ClientSideReject(rc))
       return 0;
    if(rc != RC_NO_MONEY && rc != RC_INVALID_VOLUME && rc != RC_INVALID_STOPS && rc != RC_TRADE_DISABLED &&
       rc != RC_MARKET_CLOSED && rc != RC_LIMIT_VOLUME)
@@ -682,12 +801,33 @@ int TryEntry(int key, datetime nyNow)
    return -1;
   }
 
+// A position bought on the previous session day, and today is a signal day again: sell it now (16:05) and buy
+// again at the next heartbeat, a new trade with its own stop. Selling realizes yesterday's trade in today's FTMO
+// day, so tomorrow's daily limit starts from a balance that already contains it (held on, its floating loss would
+// count against tomorrow's limit as well and leave the other EA almost no stop room).
+// 2 = sold, buy again now; 0 = transient (retry); -1 = no new signal (sold at the exit time as planned)
+int TryRoll(int key, datetime nyNow)
+  {
+   double hi, lo, cl;
+   if(!SessionStats(key, hi, lo, cl)) return 0;
+   double ibs = (cl - lo) / (hi - lo);
+   if(ibs >= InpIbsMax)
+     {
+      LogRow("NO TRADE (position sold at the exit time)", nyNow, cl, ibs, hi, lo, 0);
+      return -1;
+     }
+   LogRow("SIGNAL AGAIN: sell now, buy again", nyNow, cl, ibs, hi, lo, 0);
+   if(CloseAllSafe("signal again")) return 2;
+   return 0;
+  }
+
 void ResetState()
   {
    g_offsetOk = false; g_targetDone = false; g_targetClosing = false;
    g_anchorDay = 0; g_anchor = 0; g_guardDay = 0;
    g_closePending = false; g_closeFailAt = 0; g_closeFails = 0; g_waitTick = false; g_inTick = false;
-   g_entryDoneDay = 0; g_lastOpenTry = 0; g_dupLogAt = 0; g_lastRiskCheck = 0;
+   g_entryDoneDay = 0; g_lastOpenTry = 0; g_dupLogAt = 0; g_lastRiskCheck = 0; g_sessLogDay = 0;
+   g_lastRoomBal = 0; g_lastRoomNPos = -1; g_lastRoomSig = 0; g_noRoomLogAt = 0;
    g_ready = false; g_readySince = 0; g_login = 0;
   }
 
@@ -741,7 +881,8 @@ void Heartbeat()
    if(nOwn > 1) CloseDuplicates();
    double eq = AccountInfoDouble(ACCOUNT_EQUITY);
 
-   // profit target (same rule as IntradayMomentum)
+   // profit target (same rule as IntradayMomentum). "Done" only once the whole account is flat: until then
+   // the other EA's close can still move the closed balance back below the target.
    if(InpTargetPct > 0 && !g_targetDone)
      {
       double tgt = InpInitialBalance * (1.0 + InpTargetPct / 100.0);
@@ -755,8 +896,18 @@ void Heartbeat()
       bal = AccountInfoDouble(ACCOUNT_BALANCE);
       if(!HasPosition() && (g_targetClosing || bal >= tgt))
         {
-         g_targetClosing = false;
-         if(bal >= tgt) { g_targetDone = true; PrintFormat("[IBS] PROFIT TARGET DONE: closed balance %.2f >= %.2f. No more entries.", bal, tgt); }
+         if(PositionsTotal() > 0)
+           {
+            if(!g_targetClosing)
+               PrintFormat("[IBS] balance %.2f at the target %.2f: no entries until the other positions are closed", bal, tgt);
+            g_targetClosing = true;
+           }
+         else
+           {
+            g_targetClosing = false;
+            if(bal >= tgt) { g_targetDone = true; PrintFormat("[IBS] PROFIT TARGET DONE: closed balance %.2f >= %.2f. No more entries.", bal, tgt); }
+            else PrintFormat("[IBS] target close slipped: balance %.2f < %.2f, trading continues", bal, tgt);
+           }
         }
      }
 
@@ -773,51 +924,68 @@ void Heartbeat()
       if(HasPosition()) CloseAllSafe("equity guard");
      }
 
-   // exit: a position from an earlier NY day is sold at InpExitHHMM on a session day, or at once on a day
-   // that should not be held (unscheduled closure, early close, a missed exit)
-   if(HasPosition())
+   // exit at InpExitHHMM on the next session day; at once on a day that should not be held (weekend, holiday,
+   // early close: only after a missed exit) or when the exit day was missed
+   if(nOwn == 1 && PositionSelectByTicket(own))
      {
-      if(PositionSelectByTicket(own))
+      int openKey = DayKey(ServerToNy((datetime)PositionGetInteger(POSITION_TIME)));
+      int dtype = DayType(key);
+      bool due = false;
+      if(openKey != key)
         {
-         int openKey = DayKey(ServerToNy((datetime)PositionGetInteger(POSITION_TIME)));
-         int dtype = DayType(key);
-         bool due = false;
-         if(openKey != key)
-           {
-            if(dtype == 1 && hhmm >= InpExitHHMM) due = true;            // normal exit
-            if(dtype != 1) due = true;                                    // should not be here: close at the first tick
-            if(DayType(openKey) == 1 && PrevSessionKey(key) != openKey && openKey < key) due = true;  // missed exit day
-           }
-         if(due)
-           {
-            if(!g_closePending) { g_closePending = true; }
-            if(CloseAllSafe("exit"))
-              {
-               g_closePending = false;
-               LogRow("SELL", nyNow, SymbolInfoDouble(_Symbol, SYMBOL_BID), 0, 0, 0, 0);
-              }
-           }
+         if(dtype == 1 && hhmm >= InpExitHHMM) due = true;
+         if(dtype != 1) due = true;
+         if(openKey < key && PrevSessionKey(key) != openKey) due = true;
+        }
+      if(due)
+        {
+         g_closePending = true;
+         if(CloseAllSafe("exit"))
+            LogRow("SELL", nyNow, SymbolInfoDouble(_Symbol, SYMBOL_BID), 0, 0, 0, 0);
+         return;                                       // nothing else until the position is gone
         }
      }
 
-   // stop vs room: every minute and at once after a new FTMO day
-   if(HasPosition() && srv - g_lastRiskCheck >= 60)
+   // stop vs room: every minute, at once after a new FTMO day, and at once when the balance, the number of
+   // positions or another position's stop changes (the other EA opened, closed, slipped past its stop, moved it)
+   if(nOwn == 1 && !(g_waitTick && !g_inTick))
      {
-      g_lastRiskCheck = srv;
-      CheckOwnStop();
+      double rb = AccountInfoDouble(ACCOUNT_BALANCE), rs = OtherStopSig();
+      int rn = PositionsTotal();
+      if(srv - g_lastRiskCheck >= 60 || rb != g_lastRoomBal || rn != g_lastRoomNPos || rs != g_lastRoomSig)
+        {
+         g_lastRiskCheck = srv; g_lastRoomBal = rb; g_lastRoomNPos = rn; g_lastRoomSig = rs;
+         CheckOwnStop(nowMin);
+        }
      }
 
-   // entry window
+   // entry window: buy (yesterday's position: sold first if today is a signal day again)
    if(g_entryDoneDay == key) return;
    if(hhmm < InpEntryHHMM) return;
    if(hhmm > InpEntryLastHHMM) { g_entryDoneDay = key; return; }
    if(DayType(key) != 1 || DayType(NextDayKey(key)) != 1) { g_entryDoneDay = key; return; }   // never hold over a weekend/holiday
-   if(g_targetDone || g_targetClosing || g_guardDay == key || g_closePending) { g_entryDoneDay = key; return; }
-   if(EnteredOn(key)) { g_entryDoneDay = key; return; }
-   if(HasPosition()) { g_entryDoneDay = key; return; }   // yesterday's position still open: no stacking
-   if(srv - g_lastOpenTry < 10) return;
-   int rc = TryEntry(key, nyNow);
-   if(rc != 0) g_entryDoneDay = key;
+   if(g_targetDone || g_targetClosing || g_guardDay == key) { g_entryDoneDay = key; return; }
+   if(g_closePending || nOwn > 1) return;                                   // a close is still under way
+   if((int)GvGet("doneday", 0) == key) { g_entryDoneDay = key; return; }    // decided before a restart
+   int rc;
+   if(nOwn == 1)
+     {
+      if(!PositionSelectByTicket(own)) return;
+      int openKey = DayKey(ServerToNy((datetime)PositionGetInteger(POSITION_TIME)));
+      if(openKey >= key) { g_entryDoneDay = key; return; }                // bought today already
+      if(srv - g_lastOpenTry < 10) return;
+      g_lastOpenTry = srv;
+      rc = TryRoll(key, nyNow);
+      if(rc == 2) { g_lastOpenTry = 0; return; }                         // sold: buy again at the next heartbeat
+     }
+   else
+     {
+      if(EnteredOn(key)) { g_entryDoneDay = key; return; }
+      if(srv - g_lastOpenTry < 10) return;
+      g_lastOpenTry = srv;
+      rc = TryEntry(key, nyNow);
+     }
+   if(rc != 0) { g_entryDoneDay = key; GvSave("doneday", key); }
   }
 
 //+------------------------------------------------------------------+
