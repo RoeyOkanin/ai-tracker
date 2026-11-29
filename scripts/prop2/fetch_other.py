@@ -32,7 +32,8 @@ def day(sym, d):
             n = len(raw) // 24
             a = np.frombuffer(raw[:n * 24], dtype=np.dtype([("t", ">i4"), ("o", ">i4"), ("c", ">i4"),
                                                           ("l", ">i4"), ("h", ">i4"), ("v", ">f4")]))
-            df = pd.DataFrame({"o": a["o"], "h": a["h"], "l": a["l"], "c": a["c"], "v": a["v"].astype(float)})
+            df = pd.DataFrame({k: a[k].astype("<i8") for k in "ohlc"})
+            df["v"] = a["v"].astype("<f8")
             df.index = pd.Timestamp(d, tz="UTC") + pd.to_timedelta(a["t"], unit="s")
             return df[df.v > 0]
         except Exception as e:
@@ -59,13 +60,7 @@ def fetch(sym):
     print(sym, len(b), b.index[0], b.index[-1], f"{time.time()-t0:.0f}s", flush=True)
 
 
-for s in SYMS:
-    try:
-        fetch(s)
-    except Exception as e:
-        print("sym fail", s, e, flush=True)
-
-try:
+def yfdaily():
     import yfinance as yf
     T = ["GC=F", "SI=F", "CL=F", "HG=F", "ZN=F", "ZB=F", "6E=F", "6J=F", "6B=F", "6A=F", "NQ=F", "ES=F", "YM=F",
          "RTY=F", "^GDAXI", "^N225", "^FTSE", "^STOXX50E", "^NDX", "^GSPC", "^VIX", "DX-Y.NYB", "EURUSD=X",
@@ -81,5 +76,13 @@ try:
             print("yf miss", t, e)
     pd.concat(rows).to_csv(OUT / "daily_yf.csv.gz")
     print("yf daily ok", sum(len(r) for r in rows))
-except Exception as e:
-    print("yf fail", e)
+
+
+if __name__ == "__main__":
+    arg = sys.argv[1]
+    if arg == "YF":
+        yfdaily()
+    else:
+        x = day(arg, dt.date(2025, 3, 5))
+        print("probe", arg, None if x is None else (len(x), x.head(2).to_dict("records")), flush=True)
+        fetch(arg)
