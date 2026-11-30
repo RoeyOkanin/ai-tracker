@@ -1,0 +1,58 @@
+name: publish-dashboard
+
+# ai-tracker is private, so GitHub Pages can't serve it on the free plan.
+# This copies docs/ to the public repo RoeyOkanin/roeyokanin.github.io, folder ai-tracker/,
+# so the dashboard keeps its address: https://roeyokanin.github.io/ai-tracker/
+# Needs repo secret PAGES_TOKEN: fine-grained PAT, only that repo, Contents: Read and write.
+
+on:
+  workflow_run:
+    workflows: [daily-update, switch-strategy, trade, universe-refresh]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/publish-dashboard.yml"]
+  schedule:
+    - cron: "15 23 * * 1-5"     # fallback, after the nightly jobs
+  workflow_dispatch:
+
+concurrency:
+  group: publish-dashboard
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout ai-tracker (latest main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: src
+
+      - name: Checkout public dashboard repo
+        uses: actions/checkout@v4
+        with:
+          repository: RoeyOkanin/roeyokanin.github.io
+          token: ${{ secrets.PAGES_TOKEN }}
+          path: site
+
+      - name: Copy docs/ -> site/ai-tracker/
+        run: |
+          mkdir -p site/ai-tracker
+          rsync -a --delete src/docs/ site/ai-tracker/
+          # root of the user site just forwards to the dashboard
+          if [ ! -f site/index.html ]; then
+            printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=ai-tracker/"><a href="ai-tracker/">AI Tracker</a>\n' > site/index.html
+          fi
+
+      - name: Commit and push if changed
+        working-directory: site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "dashboard: sync from ai-tracker $(cd ../src && git rev-parse --short HEAD)"
+          for i in 1 2 3; do git push && exit 0; sleep 5; git pull --rebase origin HEAD; done
+          exit 1
