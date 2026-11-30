@@ -10,7 +10,7 @@ on:
     workflows: [daily-update, switch-strategy, trade, universe-refresh]
     types: [completed]
   push:
-    branches: [main, claude/project-thread-4bt3rj]   # TEMP: test from PR branch
+    branches: [main]
     paths: ["docs/**", ".github/workflows/publish-dashboard.yml"]
   schedule:
     - cron: "15 23 * * 1-5"     # fallback, after the nightly jobs
