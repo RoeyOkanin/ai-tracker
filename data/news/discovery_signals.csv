@@ -214,18 +214,20 @@ date,name,items,tight,ease,friction
 2026-11-30,Dycom,2,0,0,0
 2026-11-30,Generac,1,0,0,0
 2026-11-30,Sterling Infrastructure,1,0,0,0
-2026-11-30,TeraWulf,3,0,0,0
+2026-11-30,TeraWulf,4,0,0,0
 2026-12-01,BWX Technologies,1,0,0,0
 2026-12-01,Caterpillar,2,1,0,0
 2026-12-01,Centrus Energy,1,0,0,0
 2026-12-01,Cerebras,1,0,0,0
 2026-12-01,Core Scientific,1,0,0,0
-2026-12-01,Hut 8,4,0,0,0
+2026-12-01,Cummins,1,0,0,0
+2026-12-01,Hut 8,5,0,0,0
 2026-12-01,NetApp,1,0,0,0
 2026-12-01,Nokia,1,0,0,0
 2026-12-01,Primoris,3,0,0,0
 2026-12-01,Sterling Infrastructure,1,0,0,0
 2026-12-01,Trane,2,0,0,0
+2026-12-01,Vicor,1,0,0,0
 2026-12-02,Argan,1,0,0,0
 2026-12-02,Caterpillar,1,0,0,0
 2026-12-02,Cerebras,1,0,0,0
@@ -237,13 +239,21 @@ date,name,items,tight,ease,friction
 2026-12-02,Johnson Controls,1,0,0,0
 2026-12-02,Navitas,1,0,0,0
 2026-12-02,NetApp,5,0,0,0
+2026-12-02,Nokia,1,0,0,0
 2026-12-02,Sterling Infrastructure,1,0,0,0
 2026-12-02,Trane,2,0,0,0
-2026-12-03,Argan,1,0,0,0
+2026-12-03,Argan,2,0,0,0
 2026-12-03,BWX Technologies,1,0,0,0
+2026-12-03,Comfort Systems,1,0,0,0
 2026-12-03,Core Scientific,1,0,0,0
 2026-12-03,Dycom,2,0,0,0
 2026-12-03,EMCOR,1,0,0,0
 2026-12-03,Nokia,1,0,0,0
 2026-12-03,Pure Storage,1,0,0,0
 2026-12-03,TE Connectivity,1,0,0,0
+2026-12-03,Vicor,1,0,0,0
+2026-12-04,Argan,1,0,0,0
+2026-12-04,BWX Technologies,1,0,0,0
+2026-12-04,Cisco,1,0,0,0
+2026-12-04,Cummins,2,0,0,0
+2026-12-04,TeraWulf,2,0,0,0
