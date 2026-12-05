@@ -221,6 +221,7 @@ date,name,items,tight,ease,friction
 2026-12-01,Cerebras,1,0,0,0
 2026-12-01,Core Scientific,1,0,0,0
 2026-12-01,Cummins,1,0,0,0
+2026-12-01,Groq,2,0,0,0
 2026-12-01,Hut 8,5,0,0,0
 2026-12-01,NetApp,1,0,0,0
 2026-12-01,Nokia,1,0,0,0
@@ -235,12 +236,14 @@ date,name,items,tight,ease,friction
 2026-12-02,Comfort Systems,1,0,0,0
 2026-12-02,Core Scientific,1,0,0,0
 2026-12-02,Crusoe,1,0,0,0
+2026-12-02,Groq,1,0,0,0
 2026-12-02,Hut 8,2,0,0,0
 2026-12-02,Johnson Controls,1,0,0,0
 2026-12-02,Navitas,1,0,0,0
 2026-12-02,NetApp,5,0,0,0
 2026-12-02,Nokia,1,0,0,0
 2026-12-02,Sterling Infrastructure,1,0,0,0
+2026-12-02,TE Connectivity,1,0,0,0
 2026-12-02,Trane,2,0,0,0
 2026-12-03,Argan,2,0,0,0
 2026-12-03,BWX Technologies,1,0,0,0
@@ -252,8 +255,17 @@ date,name,items,tight,ease,friction
 2026-12-03,Pure Storage,1,0,0,0
 2026-12-03,TE Connectivity,1,0,0,0
 2026-12-03,Vicor,1,0,0,0
-2026-12-04,Argan,1,0,0,0
+2026-12-04,Argan,2,0,0,0
+2026-12-04,Ayar Labs,1,0,0,0
 2026-12-04,BWX Technologies,1,0,0,0
+2026-12-04,Caterpillar,1,0,1,0
 2026-12-04,Cisco,1,0,0,0
-2026-12-04,Cummins,2,0,0,0
-2026-12-04,TeraWulf,2,0,0,0
+2026-12-04,Core Scientific,1,0,0,0
+2026-12-04,Cummins,3,0,0,0
+2026-12-04,EMCOR,1,0,0,0
+2026-12-04,Hut 8,1,0,0,0
+2026-12-04,Navitas,1,0,0,0
+2026-12-04,Pure Storage,1,0,0,0
+2026-12-04,TeraWulf,4,0,0,0
+2026-12-05,Argan,1,0,0,0
+2026-12-05,Johnson Controls,1,0,0,0
