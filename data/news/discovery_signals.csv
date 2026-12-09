@@ -274,16 +274,24 @@ date,name,items,tight,ease,friction
 2026-12-06,Argan,1,0,0,0
 2026-12-06,Caterpillar,1,0,0,0
 2026-12-06,Centrus Energy,1,0,0,0
+2026-12-06,Comfort Systems,1,0,0,0
 2026-12-06,Generac,2,0,0,0
 2026-12-06,Groq,1,0,0,0
-2026-12-06,TeraWulf,1,0,0,0
+2026-12-06,TeraWulf,2,0,0,0
 2026-12-07,Argan,1,0,0,0
 2026-12-07,Caterpillar,1,0,0,0
 2026-12-07,Cerebras,3,0,0,0
 2026-12-07,Cisco,3,1,0,0
-2026-12-07,Galaxy Digital,1,0,0,0
+2026-12-07,Galaxy Digital,2,0,0,0
 2026-12-07,Rambus,1,0,0,0
 2026-12-07,Sterling Infrastructure,1,0,0,0
 2026-12-07,TeraWulf,2,0,0,0
 2026-12-07,Wistron,1,0,0,0
-2026-12-08,Caterpillar,1,0,0,0
+2026-12-08,Caterpillar,2,0,0,0
+2026-12-08,Cerebras,2,1,0,0
+2026-12-08,Comfort Systems,1,0,0,0
+2026-12-08,Crusoe,3,1,1,0
+2026-12-08,EMCOR,1,0,0,0
+2026-12-08,NetApp,1,0,0,0
+2026-12-08,Sterling Infrastructure,1,0,0,0
+2026-12-09,Wistron,1,0,0,0
