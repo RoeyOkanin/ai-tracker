@@ -271,7 +271,7 @@ date,name,items,tight,ease,friction
 2026-12-05,Centrus Energy,1,0,0,0
 2026-12-05,Cisco,1,0,0,0
 2026-12-05,Johnson Controls,1,0,0,0
-2026-12-06,Argan,1,0,0,0
+2026-12-06,Argan,2,0,0,0
 2026-12-06,Caterpillar,1,0,0,0
 2026-12-06,Centrus Energy,1,0,0,0
 2026-12-06,Comfort Systems,1,0,0,0
@@ -283,6 +283,7 @@ date,name,items,tight,ease,friction
 2026-12-07,Cerebras,3,0,0,0
 2026-12-07,Cisco,3,1,0,0
 2026-12-07,Galaxy Digital,2,0,0,0
+2026-12-07,Johnson Controls,1,0,0,0
 2026-12-07,Rambus,1,0,0,0
 2026-12-07,Sterling Infrastructure,1,0,0,0
 2026-12-07,TeraWulf,2,0,0,0
@@ -294,4 +295,15 @@ date,name,items,tight,ease,friction
 2026-12-08,EMCOR,1,0,0,0
 2026-12-08,NetApp,1,0,0,0
 2026-12-08,Sterling Infrastructure,1,0,0,0
+2026-12-08,Wistron,1,0,0,0
+2026-12-09,Caterpillar,1,0,0,0
+2026-12-09,Cipher Mining,1,0,0,0
+2026-12-09,Cisco,1,0,0,0
+2026-12-09,Comfort Systems,1,1,0,0
+2026-12-09,Groq,1,0,0,0
+2026-12-09,MYR Group,2,1,0,0
+2026-12-09,Navitas,1,0,0,0
+2026-12-09,Sterling Infrastructure,1,0,0,0
+2026-12-09,Trane,1,0,0,0
 2026-12-09,Wistron,1,0,0,0
+2026-12-10,Core Scientific,2,0,0,0
