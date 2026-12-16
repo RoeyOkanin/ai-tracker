@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-14",
- "generated_utc": "2026-12-15T16:12:36+00:00",
+ "generated_utc": "2026-12-16T09:59:05+00:00",
  "regime": {
   "status": "red",
   "breadth": 0.0833,
@@ -44,17 +44,17 @@
    ],
    "monitor_only": true,
    "news": {
-    "items7": 151,
-    "tight7": 10,
+    "items7": 138,
+    "tight7": 7,
     "ease7": 2,
     "friction7": 0,
-    "net7": 8,
-    "net_prev7": 9,
-    "trend": -1
+    "net7": 5,
+    "net_prev7": 13,
+    "trend": -8
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 8
+   "news_rank": 10
   },
   {
    "key": "power_equipment",
@@ -89,17 +89,17 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 365,
-    "tight7": 14,
+    "items7": 280,
+    "tight7": 13,
     "ease7": 5,
     "friction7": 8,
-    "net7": 9,
-    "net_prev7": 13,
+    "net7": 8,
+    "net_prev7": 12,
     "trend": -4
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 7
+   "news_rank": 5
   },
   {
    "key": "design",
@@ -125,17 +125,17 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 78,
-    "tight7": 11,
+    "items7": 43,
+    "tight7": 4,
     "ease7": 0,
     "friction7": 0,
-    "net7": 11,
-    "net_prev7": 3,
-    "trend": 8
+    "net7": 4,
+    "net_prev7": 10,
+    "trend": -6
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 4
+   "news_rank": 11
   },
   {
    "key": "compute",
@@ -162,13 +162,13 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 383,
-    "tight7": 39,
+    "items7": 369,
+    "tight7": 36,
     "ease7": 3,
-    "friction7": 1,
-    "net7": 36,
-    "net_prev7": 60,
-    "trend": -24
+    "friction7": 2,
+    "net7": 33,
+    "net_prev7": 63,
+    "trend": -30
    },
    "news_label": null,
    "news_label_he": null,
@@ -198,17 +198,17 @@
    ],
    "monitor_only": true,
    "news": {
-    "items7": 130,
-    "tight7": 16,
+    "items7": 120,
+    "tight7": 11,
     "ease7": 3,
     "friction7": 1,
-    "net7": 13,
-    "net_prev7": 7,
-    "trend": 6
+    "net7": 8,
+    "net_prev7": 12,
+    "trend": -4
    },
-   "news_label": "early",
-   "news_label_he": "מועמד מוקדם: החדשות מקדימות את המחיר",
-   "news_rank": 3
+   "news_label": null,
+   "news_label_he": null,
+   "news_rank": 6
   },
   {
    "key": "hyperscalers",
@@ -236,17 +236,17 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 253,
-    "tight7": 3,
+    "items7": 246,
+    "tight7": 4,
     "ease7": 1,
     "friction7": 1,
-    "net7": 2,
-    "net_prev7": 2,
+    "net7": 3,
+    "net_prev7": 3,
     "trend": 0
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 11
+   "news_rank": 12
   },
   {
    "key": "equipment",
@@ -282,17 +282,17 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 283,
+    "items7": 272,
     "tight7": 8,
-    "ease7": 9,
+    "ease7": 8,
     "friction7": 4,
-    "net7": -1,
-    "net_prev7": 20,
-    "trend": -21
+    "net7": 0,
+    "net_prev7": 18,
+    "trend": -18
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 14
+   "news_rank": 13
   },
   {
    "key": "servers",
@@ -323,17 +323,17 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 241,
+    "items7": 220,
     "tight7": 9,
-    "ease7": 2,
-    "friction7": 4,
-    "net7": 7,
-    "net_prev7": 12,
-    "trend": -5
+    "ease7": 1,
+    "friction7": 3,
+    "net7": 8,
+    "net_prev7": 9,
+    "trend": -1
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 10
+   "news_rank": 7
   },
   {
    "key": "software",
@@ -358,7 +358,7 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 66,
+    "items7": 65,
     "tight7": 1,
     "ease7": 1,
     "friction7": 0,
@@ -368,7 +368,7 @@
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 13
+   "news_rank": 14
   },
   {
    "key": "datacenter_reits",
@@ -395,10 +395,10 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 396,
+    "items7": 344,
     "tight7": 0,
     "ease7": 1,
-    "friction7": 174,
+    "friction7": 143,
     "net7": -1,
     "net_prev7": 5,
     "trend": -6
@@ -434,16 +434,16 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 224,
+    "items7": 222,
     "tight7": 23,
-    "ease7": 4,
+    "ease7": 3,
     "friction7": 2,
-    "net7": 19,
-    "net_prev7": 20,
-    "trend": -1
+    "net7": 20,
+    "net_prev7": 17,
+    "trend": 3
    },
-   "news_label": null,
-   "news_label_he": null,
+   "news_label": "early",
+   "news_label_he": "מועמד מוקדם: החדשות מקדימות את המחיר",
    "news_rank": 2
   },
   {
@@ -477,17 +477,17 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 208,
-    "tight7": 13,
+    "items7": 184,
+    "tight7": 12,
     "ease7": 3,
     "friction7": 4,
-    "net7": 10,
-    "net_prev7": 8,
-    "trend": 2
+    "net7": 9,
+    "net_prev7": 9,
+    "trend": 0
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 6
+   "news_rank": 4
   },
   {
    "key": "memory",
@@ -517,17 +517,17 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 341,
-    "tight7": 50,
-    "ease7": 48,
-    "friction7": 9,
-    "net7": 2,
-    "net_prev7": 21,
-    "trend": -19
+    "items7": 304,
+    "tight7": 47,
+    "ease7": 36,
+    "friction7": 5,
+    "net7": 11,
+    "net_prev7": 19,
+    "trend": -8
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 12
+   "news_rank": 3
   },
   {
    "key": "power_generation",
@@ -557,17 +557,17 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 363,
-    "tight7": 13,
+    "items7": 338,
+    "tight7": 8,
     "ease7": 2,
     "friction7": 8,
-    "net7": 11,
-    "net_prev7": -2,
-    "trend": 13
+    "net7": 6,
+    "net_prev7": 2,
+    "trend": 4
    },
    "news_label": null,
    "news_label_he": null,
-   "news_rank": 5
+   "news_rank": 8
   },
   {
    "key": "neoclouds",
@@ -593,13 +593,13 @@
    ],
    "monitor_only": false,
    "news": {
-    "items7": 388,
-    "tight7": 9,
+    "items7": 405,
+    "tight7": 7,
     "ease7": 1,
     "friction7": 8,
-    "net7": 8,
-    "net_prev7": -4,
-    "trend": 12
+    "net7": 6,
+    "net_prev7": 0,
+    "trend": 6
    },
    "news_label": null,
    "news_label_he": null,
@@ -630,7 +630,7 @@
    "why": "המונופול היחיד במכונות ליתוגרפיה EUV, שבלעדיהן אין שבבי AI מתקדמים",
    "company": "ASML",
    "news7": {
-    "items": 36,
+    "items": 34,
     "tight": 3,
     "ease": 1,
     "friction": 1
@@ -660,7 +660,7 @@
    "why": "ציוד לייצור שבבים מתקדמים ולזיכרון HBM",
    "company": "Applied Materials",
    "news7": {
-    "items": 38,
+    "items": 32,
     "tight": 1,
     "ease": 2,
     "friction": 3
@@ -690,9 +690,9 @@
    "why": "ציוד איכול ושיקוע, קריטי ל-HBM ולשבבים מתקדמים",
    "company": "Lam Research",
    "news7": {
-    "items": 35,
-    "tight": 2,
-    "ease": 2,
+    "items": 27,
+    "tight": 1,
+    "ease": 1,
     "friction": 2
    },
    "stretched": false
@@ -720,7 +720,7 @@
    "why": "מובילה עולמית בבקרת תהליך ומדידה בייצור שבבים",
    "company": "KLA Corp",
    "news7": {
-    "items": 25,
+    "items": 19,
     "tight": 1,
     "ease": 0,
     "friction": 0
@@ -810,7 +810,7 @@
    "why": "בדיקה אופטית לאריזה מתקדמת ו-HBM (ישראלית)",
    "company": "Camtek",
    "news7": {
-    "items": 2,
+    "items": 1,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -840,7 +840,7 @@
    "why": "בדיקה ומדידה לאריזה מתקדמת של שבבי AI",
    "company": "Onto Innovation",
    "news7": {
-    "items": 4,
+    "items": 3,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -900,7 +900,7 @@
    "why": "יצרנית ציוד שבבים יפנית גדולה",
    "company": "Tokyo Electron",
    "news7": {
-    "items": 3,
+    "items": 2,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -1010,8 +1010,8 @@
    "why": "אחת משתי ענקיות תוכנת התכנון (EDA) שכל שבב AI עובר דרכן",
    "company": "Synopsys",
    "news7": {
-    "items": 62,
-    "tight": 10,
+    "items": 29,
+    "tight": 3,
     "ease": 0,
     "friction": 0
    },
@@ -1040,8 +1040,8 @@
    "why": "השנייה בדואופול ה-EDA",
    "company": "Cadence Design",
    "news7": {
-    "items": 19,
-    "tight": 3,
+    "items": 14,
+    "tight": 2,
     "ease": 0,
     "friction": 0
    },
@@ -1100,7 +1100,7 @@
    "why": "מייצרת כמעט את כל שבבי ה-AI המתקדמים, כולל אריזת CoWoS",
    "company": "TSMC",
    "news7": {
-    "items": 47,
+    "items": 49,
     "tight": 7,
     "ease": 0,
     "friction": 2
@@ -1130,7 +1130,7 @@
    "why": "החברה הגדולה בעולם לאריזה ובדיקה של שבבים",
    "company": "ASE Technology",
    "news7": {
-    "items": 5,
+    "items": 4,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -1160,7 +1160,7 @@
    "why": "אריזה מתקדמת של שבבים, כולל שבבי AI",
    "company": "Amkor",
    "news7": {
-    "items": 6,
+    "items": 5,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -1190,7 +1190,7 @@
    "why": "סיליקון פוטוני למשדרים אופטיים בדאטה-סנטרים (ישראלית)",
    "company": "Tower Semiconductor",
    "news7": {
-    "items": 1,
+    "items": 2,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -1220,8 +1220,8 @@
    "why": "מעבדים לשרתי AI ושירותי ייצור שבבים",
    "company": "Intel",
    "news7": {
-    "items": 43,
-    "tight": 5,
+    "items": 45,
+    "tight": 4,
     "ease": 0,
     "friction": 0
    },
@@ -1250,7 +1250,7 @@
    "why": "מצעים (substrates) שעליהם יושבים שבבי AI",
    "company": "Ibiden",
    "news7": {
-    "items": 2,
+    "items": 1,
     "tight": 1,
     "ease": 0,
     "friction": 0
@@ -1280,10 +1280,10 @@
    "why": "אחת משלוש יצרניות ה-HBM בעולם",
    "company": "Micron",
    "news7": {
-    "items": 56,
-    "tight": 9,
+    "items": 64,
+    "tight": 12,
     "ease": 5,
-    "friction": 2
+    "friction": 1
    },
    "stretched": false
   },
@@ -1310,10 +1310,10 @@
    "why": "זיכרון NAND ו-SSD לאחסון בדאטה-סנטרים",
    "company": "SanDisk",
    "news7": {
-    "items": 39,
-    "tight": 2,
+    "items": 40,
+    "tight": 4,
     "ease": 0,
-    "friction": 2
+    "friction": 1
    },
    "stretched": false
   },
@@ -1340,10 +1340,10 @@
    "why": "כוננים בנפח גבוה, רובם לענן ולדאטה-סנטרים",
    "company": "Western Digital",
    "news7": {
-    "items": 40,
+    "items": 37,
     "tight": 2,
-    "ease": 3,
-    "friction": 2
+    "ease": 1,
+    "friction": 0
    },
    "stretched": false
   },
@@ -1370,10 +1370,10 @@
    "why": "כוננים בנפח גבוה לענן, שבהם נשמרים הנתונים של AI",
    "company": "Seagate",
    "news7": {
-    "items": 46,
+    "items": 42,
     "tight": 14,
     "ease": 1,
-    "friction": 1
+    "friction": 0
    },
    "stretched": false
   },
@@ -1400,9 +1400,9 @@
    "why": "מובילת ה-HBM העולמית (קשה לקנות מישראל)",
    "company": "SK Hynix",
    "news7": {
-    "items": 1,
-    "tight": 1,
-    "ease": 1,
+    "items": 2,
+    "tight": 2,
+    "ease": 2,
     "friction": 0
    },
    "stretched": false
@@ -1485,7 +1485,7 @@
    "why": "המעבדים הגרפיים ששולטים באימון והרצה של מודלים",
    "company": "Nvidia",
    "news7": {
-    "items": 57,
+    "items": 59,
     "tight": 7,
     "ease": 0,
     "friction": 0
@@ -1515,8 +1515,8 @@
    "why": "המתחרה העיקרית לאנבידיה במאיצי AI, ומעבדי שרתים",
    "company": "AMD",
    "news7": {
-    "items": 42,
-    "tight": 2,
+    "items": 43,
+    "tight": 4,
     "ease": 0,
     "friction": 0
    },
@@ -1545,7 +1545,7 @@
    "why": "שבבי AI מותאמים (ASIC) לענקיות הענן, ושבבי רשת",
    "company": "Broadcom",
    "news7": {
-    "items": 44,
+    "items": 48,
     "tight": 1,
     "ease": 0,
     "friction": 0
@@ -1575,10 +1575,10 @@
    "why": "שבבים מותאמים ושבבי תקשורת אופטית לדאטה-סנטרים",
    "company": "Marvell",
    "news7": {
-    "items": 40,
+    "items": 39,
     "tight": 2,
     "ease": 0,
-    "friction": 1
+    "friction": 2
    },
    "stretched": false
   },
@@ -1605,7 +1605,7 @@
    "why": "מתגי הרשת של אשכולות שרתי AI",
    "company": "Arista Networks",
    "news7": {
-    "items": 32,
+    "items": 28,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -1635,10 +1635,10 @@
    "why": "משדרים אופטיים ורכיבי לייזר לדאטה-סנטרים",
    "company": "Coherent Corp",
    "news7": {
-    "items": 30,
+    "items": 29,
     "tight": 1,
     "ease": 0,
-    "friction": 0
+    "friction": 1
    },
    "stretched": false
   },
@@ -1665,10 +1665,10 @@
    "why": "לייזרים ומשדרים אופטיים לרשתות AI",
    "company": "Lumentum",
    "news7": {
-    "items": 36,
+    "items": 32,
     "tight": 1,
     "ease": 0,
-    "friction": 1
+    "friction": 2
    },
    "stretched": false
   },
@@ -1695,7 +1695,7 @@
    "why": "כבלים אקטיביים ושבבי קישוריות מהירה בין שרתי AI",
    "company": "Credo Technology",
    "news7": {
-    "items": 30,
+    "items": 28,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -1725,10 +1725,10 @@
    "why": "שבבי קישוריות (PCIe/CXL) בתוך שרתי AI",
    "company": "Astera Labs",
    "news7": {
-    "items": 33,
+    "items": 25,
     "tight": 1,
     "ease": 0,
-    "friction": 2
+    "friction": 1
    },
    "stretched": false
   },
@@ -1785,8 +1785,8 @@
    "why": "תקשורת אופטית בין דאטה-סנטרים",
    "company": "Ciena",
    "news7": {
-    "items": 38,
-    "tight": 7,
+    "items": 40,
+    "tight": 8,
     "ease": 0,
     "friction": 0
    },
@@ -1815,7 +1815,7 @@
    "why": "מחברים וכבלים בתוך מתלי שרתי AI",
    "company": "Amphenol",
    "news7": {
-    "items": 11,
+    "items": 10,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -1845,8 +1845,8 @@
    "why": "סיבים אופטיים לדאטה-סנטרים",
    "company": "Corning",
    "news7": {
-    "items": 25,
-    "tight": 2,
+    "items": 19,
+    "tight": 1,
     "ease": 1,
     "friction": 1
    },
@@ -1875,7 +1875,7 @@
    "why": "משדרים אופטיים לענקיות הענן (חברה קטנה ותנודתית)",
    "company": "Applied Optoelectronics",
    "news7": {
-    "items": 16,
+    "items": 19,
     "tight": 3,
     "ease": 2,
     "friction": 0
@@ -1905,7 +1905,7 @@
    "why": "שרתי AI ומתלים מקוררי נוזל",
    "company": "Super Micro Computer",
    "news7": {
-    "items": 38,
+    "items": 29,
     "tight": 1,
     "ease": 0,
     "friction": 1
@@ -1935,8 +1935,8 @@
    "why": "שרתי AI לענקיות ולארגונים",
    "company": "Dell AI servers",
    "news7": {
-    "items": 39,
-    "tight": 1,
+    "items": 40,
+    "tight": 2,
     "ease": 0,
     "friction": 0
    },
@@ -1965,7 +1965,7 @@
    "why": "מייצרת שרתים ומתגים לענקיות הענן",
    "company": "Celestica",
    "news7": {
-    "items": 27,
+    "items": 24,
     "tight": 0,
     "ease": 1,
     "friction": 0
@@ -1996,7 +1996,7 @@
    "company": "Jabil",
    "news7": {
     "items": 18,
-    "tight": 1,
+    "tight": 0,
     "ease": 0,
     "friction": 0
    },
@@ -2025,10 +2025,10 @@
    "why": "שרתי AI ורשתות, אבל חלק קטן מההכנסות",
    "company": "Hewlett Packard Enterprise",
    "news7": {
-    "items": 26,
+    "items": 20,
     "tight": 1,
     "ease": 0,
-    "friction": 2
+    "friction": 1
    },
    "stretched": false
   },
@@ -2130,8 +2130,8 @@
    "why": "מערכות חשמל וקירור לדאטה-סנטרים",
    "company": "Vertiv",
    "news7": {
-    "items": 34,
-    "tight": 2,
+    "items": 29,
+    "tight": 4,
     "ease": 0,
     "friction": 2
    },
@@ -2160,7 +2160,7 @@
    "why": "ציוד חלוקת חשמל; הדאטה-סנטרים הם מנוע הצמיחה",
    "company": "Eaton",
    "news7": {
-    "items": 26,
+    "items": 23,
     "tight": 0,
     "ease": 1,
     "friction": 0
@@ -2190,10 +2190,10 @@
    "why": "טורבינות גז וציוד רשת, בביקוש גבוה מדאטה-סנטרים",
    "company": "GE Vernova",
    "news7": {
-    "items": 40,
-    "tight": 2,
+    "items": 39,
+    "tight": 4,
     "ease": 2,
-    "friction": 4
+    "friction": 5
    },
    "stretched": false
   },
@@ -2220,10 +2220,10 @@
    "why": "בונה את רשת החשמל והחיבורים לדאטה-סנטרים",
    "company": "Quanta Services",
    "news7": {
-    "items": 16,
-    "tight": 5,
+    "items": 15,
+    "tight": 2,
     "ease": 0,
-    "friction": 2
+    "friction": 1
    },
    "stretched": false
   },
@@ -2280,8 +2280,8 @@
    "why": "מערכות קירור לדאטה-סנטרים",
    "company": "Modine",
    "news7": {
-    "items": 26,
-    "tight": 1,
+    "items": 16,
+    "tight": 0,
     "ease": 1,
     "friction": 1
    },
@@ -2310,10 +2310,10 @@
    "why": "תאי דלק לייצור חשמל באתר הדאטה-סנטר",
    "company": "Bloom Energy",
    "news7": {
-    "items": 31,
-    "tight": 1,
+    "items": 28,
+    "tight": 3,
     "ease": 0,
-    "friction": 1
+    "friction": 2
    },
    "stretched": false
   },
@@ -2340,7 +2340,7 @@
    "why": "שבבי ניהול חשמל לשרתי AI",
    "company": "Monolithic Power",
    "news7": {
-    "items": 13,
+    "items": 12,
     "tight": 1,
     "ease": 0,
     "friction": 0
@@ -2370,7 +2370,7 @@
    "why": "ציוד מיתוג חשמלי, חשיפה גדלה לדאטה-סנטרים",
    "company": "Powell Industries",
    "news7": {
-    "items": 13,
+    "items": 11,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -2490,7 +2490,7 @@
    "why": "חשמל גרעיני בחוזים ארוכים עם ענקיות הענן",
    "company": "Constellation Energy",
    "news7": {
-    "items": 25,
+    "items": 23,
     "tight": 2,
     "ease": 1,
     "friction": 1
@@ -2520,7 +2520,7 @@
    "why": "ייצור חשמל עם חוזים לדאטה-סנטרים",
    "company": "Vistra",
    "news7": {
-    "items": 24,
+    "items": 21,
     "tight": 1,
     "ease": 0,
     "friction": 0
@@ -2550,7 +2550,7 @@
    "why": "תחנה גרעינית שמספקת חשמל לדאטה-סנטר של אמזון",
    "company": "Talen Energy",
    "news7": {
-    "items": 7,
+    "items": 4,
     "tight": 1,
     "ease": 1,
     "friction": 0
@@ -2580,7 +2580,7 @@
    "why": "ייצור חשמל, חשיפה גדלה לדאטה-סנטרים",
    "company": "NRG Energy",
    "news7": {
-    "items": 13,
+    "items": 11,
     "tight": 2,
     "ease": 0,
     "friction": 0
@@ -2610,8 +2610,8 @@
    "why": "כורים גרעיניים קטנים לדאטה-סנטרים, עוד בלי הכנסות משמעותיות",
    "company": "Oklo",
    "news7": {
-    "items": 25,
-    "tight": 1,
+    "items": 26,
+    "tight": 0,
     "ease": 0,
     "friction": 2
    },
@@ -2640,7 +2640,7 @@
    "why": "כורים גרעיניים קטנים, עוד בלי הכנסות משמעותיות",
    "company": "NuScale Power",
    "news7": {
-    "items": 32,
+    "items": 28,
     "tight": 0,
     "ease": 0,
     "friction": 3
@@ -2670,7 +2670,7 @@
    "why": "אורניום לתחנות גרעיניות, חשיפה עקיפה",
    "company": "Cameco",
    "news7": {
-    "items": 16,
+    "items": 13,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -2730,7 +2730,7 @@
    "why": "דאטה-סנטרים להשכרה לענקיות הענן",
    "company": "Digital Realty",
    "news7": {
-    "items": 15,
+    "items": 11,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -2760,7 +2760,7 @@
    "why": "בונה ומשכירה דאטה-סנטרים ייעודיים ל-AI",
    "company": "Applied Digital",
    "news7": {
-    "items": 37,
+    "items": 33,
     "tight": 0,
     "ease": 0,
     "friction": 1
@@ -2789,7 +2789,12 @@
    "exposure": "driver",
    "why": "דאטה-סנטרים הם מנוע הצמיחה, אבל חלק קטן מההכנסות",
    "company": "Iron Mountain",
-   "news7": null,
+   "news7": {
+    "items": 1,
+    "tight": 0,
+    "ease": 0,
+    "friction": 0
+   },
    "stretched": false
   },
   {
@@ -2815,8 +2820,8 @@
    "why": "Azure, ומהמשקיעות הגדולות בתשתיות AI",
    "company": "Microsoft data center",
    "news7": {
-    "items": 45,
-    "tight": 2,
+    "items": 46,
+    "tight": 1,
     "ease": 0,
     "friction": 0
    },
@@ -2845,7 +2850,7 @@
    "why": "AWS ושבבי Trainium",
    "company": "AWS data center",
    "news7": {
-    "items": 46,
+    "items": 50,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -2875,7 +2880,7 @@
    "why": "Google Cloud, שבבי TPU ומודלי Gemini",
    "company": "Google data center",
    "news7": {
-    "items": 44,
+    "items": 50,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -2905,7 +2910,7 @@
    "why": "מהמשקיעות הגדולות בדאטה-סנטרים למודלים שלה",
    "company": "Meta data center",
    "news7": {
-    "items": 42,
+    "items": 41,
     "tight": 0,
     "ease": 0,
     "friction": 1
@@ -2965,10 +2970,10 @@
    "why": "ענן GPU ייעודי ל-AI",
    "company": "CoreWeave",
    "news7": {
-    "items": 42,
+    "items": 48,
     "tight": 0,
     "ease": 0,
-    "friction": 2
+    "friction": 1
    },
    "stretched": false
   },
@@ -2996,7 +3001,7 @@
    "company": "Nebius",
    "news7": {
     "items": 44,
-    "tight": 2,
+    "tight": 1,
     "ease": 0,
     "friction": 2
    },
@@ -3025,10 +3030,10 @@
    "why": "עוברת מכריית ביטקוין לענן AI",
    "company": "IREN",
    "news7": {
-    "items": 49,
+    "items": 48,
     "tight": 2,
     "ease": 0,
-    "friction": 1
+    "friction": 0
    },
    "stretched": false
   },
@@ -3055,7 +3060,7 @@
    "why": "פלטפורמת AI לארגונים ולממשלות",
    "company": "Palantir",
    "news7": {
-    "items": 41,
+    "items": 38,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -3085,7 +3090,7 @@
    "why": "סוכני AI לארגונים, עוד חלק קטן מההכנסות",
    "company": "ServiceNow",
    "news7": {
-    "items": 25,
+    "items": 27,
     "tight": 1,
     "ease": 1,
     "friction": 0
@@ -3145,7 +3150,7 @@
    "why": "שבבים אנלוגיים; במעקב כי היא ב-SMH",
    "company": "Analog Devices",
    "news7": {
-    "items": 17,
+    "items": 15,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -3175,7 +3180,7 @@
    "why": "שבבים לרכב ולתעשייה; במעקב כי היא ב-SMH",
    "company": "NXP Semiconductors",
    "news7": {
-    "items": 13,
+    "items": 12,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -3205,7 +3210,7 @@
    "why": "מיקרו-בקרים; במעקב כי היא ב-SMH",
    "company": "Microchip Technology",
    "news7": {
-    "items": 18,
+    "items": 16,
     "tight": 1,
     "ease": 0,
     "friction": 0
@@ -3235,7 +3240,7 @@
    "why": "שבבי הספק לרכב ולתעשייה; במעקב כי היא ב-SMH",
    "company": "onsemi",
    "news7": {
-    "items": 6,
+    "items": 5,
     "tight": 0,
     "ease": 0,
     "friction": 0
@@ -3295,8 +3300,8 @@
    "why": "שבבים לסמארטפונים ומחשבי AI; במעקב כי היא ב-SMH",
    "company": "Qualcomm",
    "news7": {
-    "items": 36,
-    "tight": 1,
+    "items": 34,
+    "tight": 0,
     "ease": 1,
     "friction": 0
    },
@@ -3405,11 +3410,11 @@
   "זיכרון ואחסון: צנחה מהמקום 9 למקום 13 בחודש האחרון",
   "שרתים ומתלים: צנחה מהמקום 3 למקום 7 בחודש האחרון",
   "ציוד חשמל וקירור: קפצה מהמקום 12 למקום 2 בחודש האחרון",
-  "מעבדים ומכשירי קצה (מעקב): מועמד מוקדם: החדשות מקדימות את המחיר (חדשות 7 ימים: 16 סימני מחסור, 3 סימני הקלה; שלב מחיר: קר)"
+  "ייצור ואריזה מתקדמת: מועמד מוקדם: החדשות מקדימות את המחיר (חדשות 7 ימים: 23 סימני מחסור, 3 סימני הקלה; שלב מחיר: קר)"
  ],
  "news_radar": {
-  "as_of": "2026-12-15",
-  "generated_utc": "2026-12-15T16:08:57+00:00",
+  "as_of": "2026-12-16",
+  "generated_utc": "2026-12-16T09:55:35+00:00",
   "sources_ok": {
    "google": 165,
    "yahoo": 80
