@@ -1,7 +1,7 @@
 {
  "strategy": "switch",
  "signal_date": "2026-12-14",
- "generated_utc": "2026-12-15T16:18:15+00:00",
+ "generated_utc": "2026-12-16T09:59:35+00:00",
  "hold": "CASH",
  "rebalance_band": 0.05,
  "mode": "hold",
