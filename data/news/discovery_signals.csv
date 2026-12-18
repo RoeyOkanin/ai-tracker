@@ -344,7 +344,7 @@ date,name,items,tight,ease,friction
 2026-12-14,Trane,1,0,0,0
 2026-12-15,BWX Technologies,1,0,0,0
 2026-12-15,Centrus Energy,1,0,0,0
-2026-12-15,Cerebras,3,1,0,0
+2026-12-15,Cerebras,4,1,0,0
 2026-12-15,Cisco,1,0,0,0
 2026-12-15,Comfort Systems,3,0,0,0
 2026-12-15,Galaxy Digital,1,0,0,0
@@ -354,19 +354,28 @@ date,name,items,tight,ease,friction
 2026-12-15,NetApp,1,0,0,0
 2026-12-15,Sanmina,1,0,0,0
 2026-12-15,Sterling Infrastructure,1,0,0,0
-2026-12-15,TeraWulf,6,0,0,0
+2026-12-15,TeraWulf,7,0,0,0
+2026-12-16,Argan,1,0,0,0
 2026-12-16,Caterpillar,3,0,0,0
-2026-12-16,Cerebras,3,0,0,0
+2026-12-16,Cerebras,4,0,0,0
 2026-12-16,Cisco,3,0,0,0
 2026-12-16,Comfort Systems,1,0,0,0
-2026-12-16,EMCOR,2,0,0,0
+2026-12-16,EMCOR,3,0,0,0
 2026-12-16,InnoLight,1,0,0,0
 2026-12-16,MYR Group,1,0,0,0
 2026-12-16,Navitas,1,0,0,0
 2026-12-16,Nokia,1,0,0,0
 2026-12-16,Primoris,1,0,0,0
+2026-12-16,Sanmina,1,0,0,0
 2026-12-16,Sterling Infrastructure,1,0,0,0
 2026-12-16,TE Connectivity,1,0,0,0
-2026-12-16,TeraWulf,4,0,0,0
+2026-12-16,TeraWulf,5,0,0,0
 2026-12-16,Wistron,1,0,0,0
-2026-12-17,TeraWulf,1,0,0,0
+2026-12-17,Cerebras,3,0,0,0
+2026-12-17,Cisco,1,0,0,0
+2026-12-17,Cummins,1,0,0,0
+2026-12-17,Dycom,1,0,0,0
+2026-12-17,EMCOR,1,0,0,0
+2026-12-17,NetApp,1,0,0,0
+2026-12-17,TeraWulf,5,0,0,0
+2026-12-17,Trane,1,0,0,0
