@@ -358,12 +358,12 @@ date,name,items,tight,ease,friction
 2026-12-16,Argan,1,0,0,0
 2026-12-16,Caterpillar,3,0,0,0
 2026-12-16,Cerebras,4,0,0,0
-2026-12-16,Cisco,3,0,0,0
+2026-12-16,Cisco,4,0,0,0
 2026-12-16,Comfort Systems,1,0,0,0
 2026-12-16,EMCOR,3,0,0,0
 2026-12-16,InnoLight,1,0,0,0
 2026-12-16,MYR Group,1,0,0,0
-2026-12-16,Navitas,1,0,0,0
+2026-12-16,Navitas,2,0,0,0
 2026-12-16,Nokia,1,0,0,0
 2026-12-16,Primoris,1,0,0,0
 2026-12-16,Sanmina,1,0,0,0
@@ -377,5 +377,15 @@ date,name,items,tight,ease,friction
 2026-12-17,Dycom,1,0,0,0
 2026-12-17,EMCOR,1,0,0,0
 2026-12-17,NetApp,1,0,0,0
-2026-12-17,TeraWulf,5,0,0,0
+2026-12-17,TeraWulf,6,0,0,0
 2026-12-17,Trane,1,0,0,0
+2026-12-18,Caterpillar,1,0,0,0
+2026-12-18,Cerebras,1,0,0,0
+2026-12-18,Cisco,1,0,0,0
+2026-12-18,Comfort Systems,1,0,1,0
+2026-12-18,Flex Ltd,2,0,0,0
+2026-12-18,Hut 8,1,0,0,0
+2026-12-18,Lasertec,1,0,0,0
+2026-12-18,Nokia,1,0,0,0
+2026-12-18,TeraWulf,2,0,0,0
+2026-12-19,TeraWulf,1,0,0,0
