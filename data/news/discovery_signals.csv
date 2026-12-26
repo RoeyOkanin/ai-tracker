@@ -422,7 +422,7 @@ date,name,items,tight,ease,friction
 2026-12-22,Generac,1,0,0,0
 2026-12-22,Hut 8,1,0,0,0
 2026-12-22,Primoris,2,0,0,0
-2026-12-22,TeraWulf,3,0,0,0
+2026-12-22,TeraWulf,4,0,0,0
 2026-12-22,Trane,6,0,0,0
 2026-12-23,Caterpillar,1,0,0,0
 2026-12-23,Cerebras,1,0,0,0
@@ -436,8 +436,13 @@ date,name,items,tight,ease,friction
 2026-12-24,BWX Technologies,1,0,0,0
 2026-12-24,Cisco,1,0,0,0
 2026-12-24,Comfort Systems,4,0,0,0
-2026-12-24,Generac,2,0,0,0
+2026-12-24,Generac,3,0,0,0
 2026-12-24,InnoLight,2,0,0,0
 2026-12-24,Nokia,1,0,0,0
 2026-12-24,Primoris,1,0,0,0
 2026-12-24,TeraWulf,2,0,0,0
+2026-12-25,Cisco,1,0,0,0
+2026-12-25,Generac,1,0,0,0
+2026-12-25,Rambus,1,1,0,0
+2026-12-25,Sterling Infrastructure,1,0,0,0
+2026-12-25,TeraWulf,1,0,0,0
