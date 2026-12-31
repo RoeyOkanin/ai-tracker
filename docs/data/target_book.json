@@ -1,6 +1,6 @@
 {
- "signal_date": "2026-12-29",
- "generated_utc": "2026-12-30T02:56:49+00:00",
+ "signal_date": "2026-12-30",
+ "generated_utc": "2026-12-31T02:57:45+00:00",
  "regime": "red",
  "rebalance_band": 0.05,
  "mode": "hold",
