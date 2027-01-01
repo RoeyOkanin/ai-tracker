@@ -1,19 +1,46 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "layers": [
   {
    "key": "equipment",
    "name": "ציוד וחומרים לייצור שבבים",
-   "items7": 221,
-   "tight7": 7,
-   "ease7": 4,
+   "items7": 223,
+   "tight7": 6,
+   "ease7": 3,
    "friction7": 0,
    "net7": 3,
-   "net_prev7": 19,
-   "trend": -16,
+   "net_prev7": 17,
+   "trend": -14,
    "tight30": 61,
    "ease30": 14,
    "headlines": [
+    {
+     "title": "KEYS Record Orders Signal Strong FY27: Can AI Demand Sustain Growth?",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/technology/ai/articles/keys-record-orders-signal-strong-121400030.html",
+     "published": "2026-12-31T12:14+00:00",
+     "tight": 1,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
+     "source": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/asml-dips-as-us-advances-new-export-curbs-china-relies-heavily-on-foreign-chip-machines-report-says/cN3bTbuRaXx",
+     "published": "2026-12-31T09:41+00:00",
+     "tight": 1,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html",
+     "published": "2026-12-31T06:45+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 0
+    },
     {
      "title": "5 Hedge Fund Favorites With the Most Upside if They Return to Their 2026 Highs in 2027",
      "source": "Insider Monkey",
@@ -40,46 +67,19 @@
      "tight": 0,
      "ease": 1,
      "friction": 0
-    },
-    {
-     "title": "Top Research Reports for Dell, BHP & Boeing",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-dell-bhp-202100191.html",
-     "published": "2026-12-29T20:21+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Which corners of tech sector look best positioned to outperform in 2027?",
-     "source": "Investing.com",
-     "url": "https://finance.yahoo.com/technology/articles/corners-tech-sector-look-best-131737512.html",
-     "published": "2026-12-29T13:17+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Philadelphia Semiconductor Index Valuation Halved—Time to Turn Bullish? WTS Flags Major DRAM Shortage in 2027, Chip Stocks Await Re-rating",
-     "source": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hTHR1em96bkVyMFNEWGdyTWFHTFRQZDM3czFCcG9tNl9ReG9FdDZibW1XbXJ6aXU5VW9FTlEtMVhLOVdqSGtGTWM4dzdTYXJxMXE5UVllQ0RELUNKRi1DSU9WeG0yM0R5TXV2blJOMWdYTlg4UlE?oc=5",
-     "published": "2026-12-28T18:16+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
     }
    ]
   },
   {
    "key": "design",
    "name": "תכנון שבבים ו-IP",
-   "items7": 36,
-   "tight7": 3,
+   "items7": 37,
+   "tight7": 2,
    "ease7": 0,
    "friction7": 0,
-   "net7": 3,
-   "net_prev7": 1,
-   "trend": 2,
+   "net7": 2,
+   "net_prev7": 2,
+   "trend": 0,
    "tight30": 18,
    "ease30": 0,
    "headlines": [
@@ -142,16 +142,43 @@
   {
    "key": "foundry",
    "name": "ייצור ואריזה מתקדמת",
-   "items7": 183,
+   "items7": 197,
    "tight7": 21,
-   "ease7": 6,
+   "ease7": 7,
    "friction7": 0,
-   "net7": 15,
-   "net_prev7": 27,
-   "trend": -12,
-   "tight30": 106,
+   "net7": 14,
+   "net_prev7": 31,
+   "trend": -17,
+   "tight30": 104,
    "ease30": 20,
    "headlines": [
+    {
+     "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
+     "published": "2026-12-31T21:07+00:00",
+     "tight": 2,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
+     "source": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html",
+     "published": "2026-12-31T06:45+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "Intel i9-14900KF and RTX 5060 Ti 16GB prebuilt PC sees a decent price cut in Newegg's After Christmas Sale",
+     "source": "PC Guide",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRW5INVkyN1RaQ2xxSWd2bWFfdmxmM2hsdWZWeUpRc0tuMzRpWk9PR1luc0xYdi1lcUZwT0ZDcFB1YXFQSE51T2ZLV3ZiZTNUR0ZiNXFXTHRMR19NSV9iTnRDTWQ5a3ZoUTJ5RUlPYzBlZzh5b3pjUFJxWnhrR3V5LTREa2dob09yejBZYjNyOUZfRkU2VWI3ZjkxWUhsWHp4T0kzN3hIdFpZeDZwNE9RZ1drcG9NT1pPMlRubzJWbHEwM0xnOHFwclZ4Y3hEaVV4dHc?oc=5",
+     "published": "2026-12-31T04:43+00:00",
+     "tight": 0,
+     "ease": 1,
+     "friction": 0
+    },
     {
      "title": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?",
      "source": "Simply Wall St.",
@@ -178,101 +205,74 @@
      "tight": 0,
      "ease": 1,
      "friction": 0
-    },
-    {
-     "title": "Intel Is Trapped at $57 With China Orders Piling Up—Why 2027 Breaks the Lock",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/30/intel-is-trapped-at-57-with-china-orders-piling-up-why-2027-breaks-the-lock/",
-     "published": "2026-12-30T15:47+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Taiwan’s Chip Export Orders Rose Over 100%, and Piper Sandler Warns of “Double-Ordering.” That’s a Risk for TSMC",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/taiwans-chip-export-orders-rose-over-100-and-piper-sandler-warns-of-double-ordering-thats-a-risk-for-tsmc?ref=yahoofinance&tlnk=yf-261230-33ph8qx4",
-     "published": "2026-12-30T11:36+00:00",
-     "tight": 0,
-     "ease": 2,
-     "friction": 0
-    },
-    {
-     "title": "China’s Shengyi Unveils USD1 Billion PCB Copper-Clad Laminate Capacity Expansion Plan",
-     "source": "Yicai Global",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWGl0bHF3VU14a1gwMFlzcVVIaEd1Um9Eb1VRM0steGJaUC11ZHd3MXJlSW8zZFhzQzJ6SDJVTHYtT2E0RHFZMmRPV3FvYVNMYnkzVlJ0N25PYnVWLUY0RDc5MWo1M3A3VW83ZjNSdlFGUEdsaWlacU92TzBZSmRTVWoyRFFha1JoaVUyZll2dlFfWkg3WURlTW9IclpwYnlSaGpZRWgyay14WGJWWTh6eWsyWTJQbFRN?oc=5",
-     "published": "2026-12-30T06:17+00:00",
-     "tight": 0,
-     "ease": 1,
-     "friction": 0
     }
    ]
   },
   {
    "key": "memory",
    "name": "זיכרון ואחסון",
-   "items7": 276,
-   "tight7": 48,
-   "ease7": 28,
+   "items7": 315,
+   "tight7": 55,
+   "ease7": 41,
    "friction7": 2,
-   "net7": 20,
-   "net_prev7": 52,
-   "trend": -32,
-   "tight30": 253,
-   "ease30": 148,
+   "net7": 14,
+   "net_prev7": 36,
+   "trend": -22,
+   "tight30": 257,
+   "ease30": 154,
    "headlines": [
     {
-     "title": "Samsung Electronics and SK hynix NAND Prices Projected to Fall 3-8% in Q1 Next Year",
-     "source": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GdXNlT3RjWUJxWVBsSHBzMUxUX01UbUlqbkt0RXA3SGkzOGVMeUpfUTZpd09FaHlSY2k0N0w0V3VFdTUyclRsamhxZVAzdHNTNGROdkJKV2JWLXVfUE9OYnpR?oc=5",
-     "published": "2026-12-31T01:42+00:00",
+     "title": "DDR5 and NAND Price Drops: Real for Chips, Not for RAM Kits",
+     "source": "Hardware Busters",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dVNUNjhHS0tVSFV6N1FPLVRhS0VzaFNRcl9VMUpkUy1uNnUyQkhINUIzRTBRZldCbDJhbnhLQnR4eGtJMWRTam1lMGNORjB3b0JBOFI5VWJ6enExa2hnOVRDUEJpQjFoTjRHMVhZOWh3NFhDc3c?oc=5",
+     "published": "2026-12-31T21:53+00:00",
      "tight": 0,
      "ease": 1,
      "friction": 0
     },
     {
-     "title": "[News] Samsung, SK hynix Reportedly Favor NAND Upgrades Over New Capacity in 2027 Amid Oversupply Risks",
-     "source": "TrendForce",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ3c0M3NHUnBrYWRPY0lLY0hLanh3MWE1Y1hkVzJaUDhIMnJQck94c3lBa2lZb0RsQWJIQmpmeGRnOUUzbnF4RTdtZFBFTWNNYnRYUHRTOE15R0R5X3hoX0hFZnRqbU1SWlpfOU85b1JBLW15X0h1Q29MNXhFYmc0OGF3UVpCY1RZVU9FempVLU9FemlMZ1kyajh2NHQzSmV4MG1zNl91U3pTM01BM1F0dEJpVm1XOWxYS2NRRk5WQjdhOWZMVHFCLXFIbTRUemtQczVGVEx5RmlkM3pV?oc=5",
-     "published": "2026-12-31T01:11+00:00",
+     "title": "Rising Memory Costs Hit Gadget Sales as Chip Demand Weakens Into 2027",
+     "source": "gadget.qoo10.co.id",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRVY2TU9rZEtSWEhRY01KV1BpMnRMekdVeEtqWWlJT2NfaThfNVVkQzkxWFY3QkdheTRoUWhtUkpLY3QwaE5FUFRwMUlIS3NsNWpOSFBFaEdtN1ppN2dVcmhvcTlPSTczdldwbnhuZ2VKOUdaSHJZTHlFOXo1QkhiOVNLODJnOHgyZFZuaVRRcmNZSVJ5NkNVWlJCUkpqUQ?oc=5",
+     "published": "2026-12-31T15:49+00:00",
      "tight": 0,
      "ease": 1,
      "friction": 0
     },
     {
-     "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVVlSX004dC1jcWx5TXhQWHQwMVpwMF9Sd0F1WUd0dmowaTdvYWZtZzRVc2NaRkpNS01WQl9XejBWelRUaVNwNEowbEpSaUd2dm54d3Q2emk3VGVVVTAyMjNZWk8tcHUwWXBvZmpuMG1kbmN5QnRYZ29jXzd4WnNYT3VpVkVjakNzT29sOFlMRFVsdldMUkJFT1lvM1lIWmhvdjhhZHFSMmY5Y2FPTEFuVTFRZWpKZmI5Wmc?oc=5",
-     "published": "2026-12-30T23:11+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "SSD memory prices to drop in early 2027 as DRAM growth slows",
-     "source": "UkrMedia News",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV1hQZ2xqQkpRZGN1eUNPNlVVQ3lJYmpEOFBRVXAxd2dkZnFNZ29ySVk5UFhjbTVlUk81Z0NSRUZJQ215ODNKT2RfbGlzdXVrQmZ0VEhwVVl2d2hUTFlMNHpBT2FzVjBzQUZISC1hUF80b2dUS3VDVEdYdzdpcnRJMFZKdlNGNG1z?oc=5",
-     "published": "2026-12-30T22:10+00:00",
+     "title": "DDR5 Contract Prices Drop 9.8% in December as Memory Market Eases",
+     "source": "gadget.qoo10.co.id",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWsxRlFyemwwaHRzZkRTVDF0UEk3SFF2Vk1meXczazVaLTVDQjdqUWxWajZJNk04YmU4dXVlS3dlYTBLbFdla0VmT0FnMFlkME1hWWpCZ3NlZVRTaXhfNjlqSDBsT0tGNEgwOTJoRDZJanJGRjhCb1VzWEVXTlQyUlpfdzVCc2Yyek5kUXhMXzdTUXFf?oc=5",
+     "published": "2026-12-31T15:48+00:00",
      "tight": 0,
      "ease": 1,
      "friction": 0
     },
     {
-     "title": "Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/micron-is-up-150-in-2026-and-its-ceo-doesnt-see-when-supply-catches-up-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-p7qjrxjq",
-     "published": "2026-12-30T21:36+00:00",
-     "tight": 2,
-     "ease": 0,
+     "title": "DDR5 Prices Fall 9.8% as NAND Costs Decline in December",
+     "source": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81a1BUSXJmaVZCNGpLWndDNHRXZW54b0twV1VYWUV0eE0xTGNEbmYtNnFmTnBNWnlOQlRxM1o3WHlXRm5qNFBidVFUUDdHWWJyX21qcXBUVkNaNTVxZHlYaUtGbjVxZw?oc=5",
+     "published": "2026-12-31T15:47+00:00",
+     "tight": 0,
+     "ease": 1,
      "friction": 0
     },
     {
-     "title": "“I Snapped Up Samsung Electronics and SK Hynix—What Should I Do?”; NAND Prices Forecast to Fall in Q1 Next Year",
-     "source": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JaEFLOWFGUnF6ZFUtYmFfckxYYWVoQU0tTElOcnh0eVBGZWkwTFIybUd1UDB1VHd3UHNVNURiVjFDd21rVlRaRVF0dVBnT3hKLWU4?oc=5",
-     "published": "2026-12-30T21:07+00:00",
+     "title": "DDR5 Prices Fall 9.8% as NAND Costs Drop Amid Weak Demand",
+     "source": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Nld4SGNsT3FHZGViWjkwQS0yOWtuUU1NenlNc09peWRoT194OTBNUHFQSV9mV0h2QnFOd29CeXNfYjZwcWFrOVpzSnhFM3BBOWkwTlBnbWVRTUIwd0lZ?oc=5",
+     "published": "2026-12-31T15:45+00:00",
      "tight": 0,
      "ease": 1,
+     "friction": 0
+    },
+    {
+     "title": "Memory Prices Fall as PC Demand Weakens",
+     "source": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5weWRlUEN3LWlmZlRlNi1Ld2hxMTc1dk8wcmc5V1BoQTFDYWdPVHRycEtieWVLNkdtWnk3cFdFVW44R1p2ZGZnNDMwMnVTb3FBTzNIbTgxZTJKcHJnVHktMnlzdi1wakU?oc=5",
+     "published": "2026-12-31T15:44+00:00",
+     "tight": 0,
+     "ease": 2,
      "friction": 0
     }
    ]
@@ -280,16 +280,52 @@
   {
    "key": "compute",
    "name": "שבבי AI",
-   "items7": 324,
-   "tight7": 28,
+   "items7": 338,
+   "tight7": 29,
    "ease7": 3,
    "friction7": 0,
-   "net7": 25,
-   "net_prev7": 26,
-   "trend": -1,
-   "tight30": 183,
-   "ease30": 22,
+   "net7": 26,
+   "net_prev7": 19,
+   "trend": 7,
+   "tight30": 181,
+   "ease30": 21,
    "headlines": [
+    {
+     "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+     "source": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
+     "published": "2026-12-31T21:07+00:00",
+     "tight": 2,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet",
+     "source": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0JMUWI5a083MmVQVm9TRWlud05CTmxySVhoUHM4Mk0ySGVsNnNjU2IyQWQ2VnhLbU9Dc2o4SHAtY09Bc0dFNXpGQy1wRVRCRHpDSkJJRDlEdE1BV2hLTTdzeUJ2QlIxYWxOMTYtZWFQTGRvc2ROLWYydE5aZmwtOU9BZFhmY0V6YVF4NWVZbm9MekJycWU0RjhXbGhJdHhvSzFn?oc=5",
+     "published": "2026-12-31T15:11+00:00",
+     "tight": 0,
+     "ease": 1,
+     "friction": 0
+    },
+    {
+     "title": "HBM Supply Remains Tight, SK Hynix Seizes the Initiative with Share and Technology",
+     "source": "NAI500",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObk9IMmJjQ3k0NFZsMnJYN2FycmJUN19SX2w0VzFrdGhDWGdSTXh2MXZ5N1Nxb1JFY3doMVNBek9ORzduN3JhSUU5T0IzX29EV0NCUVkwbzZWTXBJamNPZDI4T3hfYy1xRFNCSHpJM1VzOHA5OHQ0ZzYxSTlFOUF4eVNvdUZMS0pKdHlwdEZ3NUp0QUZxcm15dlpiSnVHaHoydEF4Y0VDa3llZURMTVRBVEV0VEQ?oc=5",
+     "published": "2026-12-31T03:39+00:00",
+     "tight": 1,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "Watch AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
+     "source": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUmlPdmZ6bWx1dklHa1hQUFpkU0VsVmFzQ3ZzcnZ2bG10NENJZ0UwNEFrUFlwWnRNTExKRUExVzdtMEE4ZElUU2sxQmVUQ2dCMTY2Y2lDcUU5VGlmcUhIVFlaa3VXcm9kZkhUWXZqUEV3cDVNVjJDd0pyQmtId1FEUWxIbUVLWXhuMm5JUmNNUmdRVTFyTndpRzRhVlVhOEh2U2hJUWlFdGpzVG4yRmpz?oc=5",
+     "published": "2026-12-31T00:00+00:00",
+     "tight": 1,
+     "ease": 0,
+     "friction": 0
+    },
     {
      "title": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
      "source": "TIKR",
@@ -307,109 +343,73 @@
      "tight": 1,
      "ease": 0,
      "friction": 0
-    },
-    {
-     "title": "Huawei Sales Record Meets AI Supply Constraints",
-     "source": "remio",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbFZMY2VGQW1OV3NJajhyZnE1N0lnMnJFMUtOUHhKblpfMHRZYk9tZjlvaVQtY0R0SEpSQXhsN0FDS3lFNUFZbVVGVDlQRVE3U1dURjUwTjk4Q2xFRmlHYjVLT3Z4b2dlSHVFLW9aMUVsb1Q3cmtvbTcxUHRPSi1IOXR1TQ?oc=5",
-     "published": "2026-12-30T18:17+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Optical Module Makers Reportedly Raise 1.6T Prices 25% to 30% on a DSP Shortage. That’s Great News for Marvell",
-     "source": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FdDhBOVRLanVNZjJjYVdtYkJIcWJaUkpQSUI0T0tQTnRGOEI2eUlKYkJldG8wRHZPOUg5SkM0SzNCUXM4Zk9zZmNYT1Z1ZHY0ZkxEQTYyb1ExM2QxU1FicXN0bUdhdGRBdFBqbEtuNTl5bXlXcHdN?oc=5",
-     "published": "2026-12-30T15:34+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Huawei prioritizes AI infrastructure in 2027 as chairman warns of supply shortages",
-     "source": "Superpower Daily",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakF3dWQzWWJwNmFwQ3NfVzdUc2E2TW1Gb0Z6REtyR2VJdVpVYmozUjBzakhSbDlXVjBDeFRqWEpTQld6bWlMWnNRNnlLRkZ4Q3IyNlFsUlp0eXBWU2tpYVUzQjdxYXU4TWhESkExaFZRQVNfQmxpWEJ3Y0ZfVlBBZ0xqbWlXUFZTVjR4UDdlNUw3Ri1mRGpzRGVUMHVjR1VpWDBIX2FFS2lXY2pjYmVPUmZUZ3VoNFk?oc=5",
-     "published": "2026-12-30T11:31+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Huawei chairman warns of supply bottlenecks amid AI boom",
-     "source": "NST Online",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUVTd00xR29SRWNqUG5idjRkZVREeF8xV0I5aHBDRWFjNUIyN2hoME1YTTR3djg2VzBtbUI0aWdHTlo5WVRoaTEzWnJxMDFOd3c4X1pnc2NwOUZpazVUVDhjeXJLU0lMdHN2NjdKTGZEQjBMUHRONlR0cXJPalUxdFNhb3Z4eWwzRUZXczFRNEduVGlwRnBpR0tzZlNFSUFXQmFaZWpQUG10a3NBa1c0ZtIBtgFBVV95cUxOLUhsdWtQdjRvZkJzanNiZzVqVHBuSWtPcWVGT2VwU2tfMDBJM0hBYXU0aWQ3Q2lKeGg0S0xiUVJuSUkwdzdJSGVacFEzZ2x3WEZtaklHOHdnOEdyV0RkM0t6dWRSNTJDT3NDc3NrS1FHOWw1VWhrZmpZYW4tS1lNd1hsc3oySzAtb1lCRUVBX29NQllQaGlJYUxYUEtfWFJnS1JFcFBqOTZ3bnRJemdpbUM1Z29pUQ?oc=5",
-     "published": "2026-12-30T06:55+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
     }
    ]
   },
   {
    "key": "networking",
    "name": "רשתות, אופטיקה וקישוריות",
-   "items7": 94,
-   "tight7": 16,
+   "items7": 114,
+   "tight7": 24,
    "ease7": 2,
    "friction7": 2,
-   "net7": 14,
+   "net7": 22,
    "net_prev7": 4,
-   "trend": 10,
-   "tight30": 45,
+   "trend": 18,
+   "tight30": 52,
    "ease30": 6,
    "headlines": [
     {
-     "title": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
+     "title": "AI Data Center Chip Shortage Extends Some Orders to Two Years",
+     "source": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FclB0dVJCSlRyVlJSOE9KeHpkUEVKOGFlNHVGMU9LTTdJNEVlVmxPanFmd2VkZzZxTTFvcjFnSl9URzJ5QUZoVU1qYzRaYmpDaVdqbV9TbFZhazg?oc=5",
+     "published": "2026-12-31T19:18+00:00",
+     "tight": 1,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "Credo's 101% Revenue Growth Meets a 10x Multiple: A Bet on the Optical DSP Shortage",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GemhDYkIxRjRUX1JEdHF6RTBXb0tmejJvLXpJUl9kZ2NZSGlIcWlPblJGN25xdHJWQjhmaEhnWDhGcnZ2US1RZ1Q3Z3owRnhqRk1LMjRQUXpiYnBqSTZOUTh1c1dYMU9WTFUzMzA3d0dWNTJLT1E?oc=5",
+     "published": "2026-12-31T18:05+00:00",
+     "tight": 1,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "TrendForce says component shortages are driving up 1.6T optical transceiver costs",
+     "source": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVo4MVEwaTZuMXBsYVo0VUp2U2hhSml1QlpEdjlPdmNuZjR4TnVXamFyNGZzRWc0Z1dfTFBjRnAxYUhka24tZWk0VEUySGFNcEV3a2NycU5JZ21odmlzRTM3OHZET3NnbGM1ZzhvMTZLMUlsT00tTThyS05XVDQtSld6NDdOY3dLUHRkYkN3?oc=5",
+     "published": "2026-12-31T16:08+00:00",
+     "tight": 1,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "Ken Fisher and 7 Other Big Funds Bought Gilead Sciences Last Quarter, While 5 Sold. Who’s Right?",
      "source": "TIKR",
-     "url": "https://www.tikr.com/blog/a-shortage-of-dsp-chips-is-credos-opening-against-marvells-estimated-60-to-70-share?ref=yahoofinance&tlnk=yf-261230-w9c656fg",
-     "published": "2026-12-30T21:36+00:00",
+     "url": "https://www.tikr.com/blog/ken-fisher-and-7-other-big-funds-bought-gilead-sciences-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-vh8849mm",
+     "published": "2026-12-31T15:21+00:00",
      "tight": 1,
      "ease": 0,
      "friction": 0
     },
     {
-     "title": "Can Coherent's $3.34B Inventory Build Fuel Future Revenue Growth?",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/coherents-3-34b-inventory-build-174100713.html",
-     "published": "2026-12-30T17:41+00:00",
-     "tight": 0,
-     "ease": 1,
-     "friction": 0
-    },
-    {
-     "title": "Optical Module Makers Reportedly Raise 1.6T Prices 25% to 30% on a DSP Shortage. That’s Great News for Marvell",
-     "source": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FdDhBOVRLanVNZjJjYVdtYkJIcWJaUkpQSUI0T0tQTnRGOEI2eUlKYkJldG8wRHZPOUg5SkM0SzNCUXM4Zk9zZmNYT1Z1ZHY0ZkxEQTYyb1ExM2QxU1FicXN0bUdhdGRBdFBqbEtuNTl5bXlXcHdN?oc=5",
-     "published": "2026-12-30T15:34+00:00",
+     "title": "Lumentum stock: TrendForce reports recent laser price increases",
+     "source": "AD HOC NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX0NhRV93NXBEVTdCY2cwQjd2UVE5MnhVZ3RNaUVSNGdhcWpaaEl3YURyZG1uWTg1YldPRklDc3pPaHRWdFpIYWJYeFZzbF9oVnRVZUE2Z1Bzb09tSHd0LXVrbVFkMlBBaERjTmZibHkzaldBeU1TZS02eDczWVgtT2ZzYXh4LU1MZ3FuaXdxOFpjTDhjcmdtMnNubE16Y1FNRjJ5OUZnbTZVX1dkamhRMkdDZjRSWHM4Ui1BbTNucG52XzQ?oc=5",
+     "published": "2026-12-31T15:03+00:00",
      "tight": 1,
      "ease": 0,
      "friction": 0
     },
     {
-     "title": "Musk: SpaceX Has “Plenty of Excess Compute”; the Bottleneck Is NVLink and Ethernet. That’s Where Nvidia’s Next Edge Is",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/musk-spacex-has-plenty-of-excess-compute-the-bottleneck-is-nvlink-and-ethernet-thats-where-nvidias-next-edge-is?ref=yahoofinance&tlnk=yf-261230-6r2cq8ww",
-     "published": "2026-12-30T13:06+00:00",
+     "title": "TrendForce: optical shortages push 1.6T transceiver costs up",
+     "source": "news.lavx.hu",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbnZmNXB4X1JlTGNRcXhnUHktZnQzR1FMX2F1aGY1Nm9taTlUcVhZQkZiLS1MVzNlYTk5Z2ptQnNDWDVsV0V6ZVhMZDNZMzcyd2hFOE9vRENWLUY1eGVvMFlHaFhSVDJzNFpfZ0x0U1BEN21iWm4zZ1hlVDJVbGRsYnJXdzFWRWV4SDlHNVZyaFVVdw?oc=5",
+     "published": "2026-12-31T11:00+00:00",
      "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "DIGITIMES Insight: Optical shortages to center on high-power lasers and 3nm DSPs from 2H27 as low-power laser prices face pressure",
-     "source": "digitimes",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZVNfQmwxZVNLclZaMDJXSWQ4cVhLVE1waExTSWgwS0RZRzF4bTlMTGg3RS1BbTdidXVzbmxiTEJmd2ktdTlRdjNDV3E0WDRTSG90U2o3UWgtU1V5RHJqLTlMMWxaZ2hiR1JUbEw2OEJjM1lyVHd6ajgzQ3YwaF8wbUk2Y2ptQ3J3N0hKVVZxYWpheG04MTNWR2RxNnZ2Zw?oc=5",
-     "published": "2026-12-30T03:14+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Optical Transceiver Prices Rise for AI Data Centers as Chip Shortage Favors Large Customers",
-     "source": "XenoSpectrum",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtbXQ3eF9obEtobnRBaEswR1pmbXlJRUNiUHgtTW5nR2JQbHA0SzNMN2VOWjA5Rk1QZzEwanFVNl90cG9GcF93WHI0RGZlay1HdlBWbmxJNEhkOFZJVWxwM3p6WEdRdlJISldvZGtTdUJFcHpUWDdn?oc=5",
-     "published": "2026-12-29T21:28+00:00",
-     "tight": 2,
      "ease": 0,
      "friction": 0
     }
@@ -418,16 +418,43 @@
   {
    "key": "servers",
    "name": "שרתים ומתלים",
-   "items7": 164,
+   "items7": 187,
    "tight7": 10,
-   "ease7": 2,
+   "ease7": 4,
    "friction7": 1,
-   "net7": 8,
-   "net_prev7": 9,
+   "net7": 6,
+   "net_prev7": 7,
    "trend": -1,
-   "tight30": 42,
-   "ease30": 6,
+   "tight30": 39,
+   "ease30": 8,
    "headlines": [
+    {
+     "title": "Rising Memory Costs Hit Gadget Sales as Chip Demand Weakens Into 2027",
+     "source": "gadget.qoo10.co.id",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRVY2TU9rZEtSWEhRY01KV1BpMnRMekdVeEtqWWlJT2NfaThfNVVkQzkxWFY3QkdheTRoUWhtUkpLY3QwaE5FUFRwMUlIS3NsNWpOSFBFaEdtN1ppN2dVcmhvcTlPSTczdldwbnhuZ2VKOUdaSHJZTHlFOXo1QkhiOVNLODJnOHgyZFZuaVRRcmNZSVJ5NkNVWlJCUkpqUQ?oc=5",
+     "published": "2026-12-31T15:49+00:00",
+     "tight": 0,
+     "ease": 1,
+     "friction": 0
+    },
+    {
+     "title": "Memory Costs Pressure Gadget Sales as Chip Demand Weakens",
+     "source": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MRml3UEtFRWpzMUVUeGxLazVtSl85ajRRWUpSWHk1LTU1cGxDaHMtQUo1U2V2V2VnYTk2NU5iMXNLdUg3cUU2ZUEwTWFnd2U0MFJlMUMzckFoM0tVc3hTN2ZWbmpaOER5?oc=5",
+     "published": "2026-12-31T15:44+00:00",
+     "tight": 0,
+     "ease": 1,
+     "friction": 0
+    },
+    {
+     "title": "Is Cisco Stock Priced Right Against Its Peers?",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/csco/articles/640657/is-cisco-stock-priced-right-against-its-peers/2026-12-31",
+     "published": "2026-12-31T12:05+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 0
+    },
     {
      "title": "You Haven't Missed Cisco, But The Bar Is High",
      "source": "Trefis",
@@ -454,118 +481,100 @@
      "tight": 0,
      "ease": 0,
      "friction": 0
-    },
-    {
-     "title": "When Will the Memory Shortage End? What the Major Forecasts Say",
-     "source": "StockTitan",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdDBNMzlyQXp1S2JoUS1MOEViQmZGMXdPY2tabHU1WWVBeERHb0QtazRsQi1rOTJtM21tUUZLRE1PLXNOWWRmU1BueVlDSFVLQ21CU2VoamszYnROTGdPR0s0R1NpLWpCblVTZFJFWDZxcDM4NlB5OEtlTnFVRWV4VDNTN3RSbUtjT3MxU3hiNGM0V0pVVkE?oc=5",
-     "published": "2026-12-30T14:12+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Can Plexus Grow Revenue Despite Component Supply Constraints?",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/plexus-grow-revenue-despite-component-112400174.html",
-     "published": "2026-12-30T11:24+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "AI-Use MLCCs See Even Two-Week Inventories Run Dry, Consumer-Grade Spot Prices Plunge… MLCC Contract Prices Diverge",
-     "source": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41b1dLM3FDRGplMFdDemk5YlZ5bzNQajJuY0poMTZIWFQ4MkxUX1pVemFGZVVFbWFMRTFCSWFtd2pQY0haa2xfS2g5V2ZjSGpjQ3R4TkxSMTAyUDFPelU1eDdQNjFFUzBvNWE2azc2bEFZRzZzNUE?oc=5",
-     "published": "2026-12-30T09:55+00:00",
-     "tight": 0,
-     "ease": 1,
-     "friction": 0
     }
    ]
   },
   {
    "key": "power_equipment",
    "name": "ציוד חשמל וקירור",
-   "items7": 187,
-   "tight7": 5,
+   "items7": 220,
+   "tight7": 7,
    "ease7": 4,
-   "friction7": 5,
-   "net7": 1,
+   "friction7": 7,
+   "net7": 3,
    "net_prev7": 10,
-   "trend": -9,
-   "tight30": 60,
+   "trend": -7,
+   "tight30": 57,
    "ease30": 18,
    "headlines": [
     {
-     "title": "General Electric (GE) Is Back In Focus, But What Is Driving The Attention?",
-     "source": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/general-electric-ge-back-focus-210827500.html",
-     "published": "2026-12-30T21:08+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 1
-    },
-    {
-     "title": "Comfort Systems Is Up 25% in 2026 but 44% Off Its May High: Take Profits, or Buy More?",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/comfort-systems-is-up-27-in-2026-but-43-off-its-may-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-6q4p4943",
-     "published": "2026-12-30T17:42+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Palo Alto, GE Vernova downgraded: Wall Street's top analyst calls",
-     "source": "The Fly",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiated-lululemon-downgraded-wall-133354953.html",
-     "published": "2026-12-30T14:38+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 1
-    },
-    {
-     "title": "Why Vertiv Stock's Biggest Risk Isn't Demand",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/vrt/articles/640173/why-vertiv-stock-s-biggest-risk-isn-t-demand/2026-12-30",
-     "published": "2026-12-30T13:15+00:00",
+     "title": "Quanta Services backlog climbs to $63.7 billion, driven largely by cloud and AI data center demand",
+     "source": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oaVR1bzItUVExV3JmQTNEQzRqdUo5WE1qM1hnenNDaFNjM2xTTWs2SzlPN1ZfeTdNaTZRRVZ4TnZHS2FaRExLbVVSc2ZNOUh0UFM3Tm1hSVBhV3pTckt6Y0oxX3lVV3VVNzVhV1hVWnNSdw?oc=5",
+     "published": "2027-01-01T01:42+00:00",
      "tight": 1,
      "ease": 0,
-     "friction": 1
-    },
-    {
-     "title": "GE Vernova: Watch Turbine Prices, Not Just Orders",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/gev/articles/640171/ge-vernova-watch-turbine-prices-not-just-orders/2026-12-30",
-     "published": "2026-12-30T13:10+00:00",
-     "tight": 0,
-     "ease": 1,
      "friction": 0
     },
     {
-     "title": "Bloom Energy Is Up 28% in a Month. Is SpaceX’s 4.3 GW Permit Filing Really That Good?",
+     "title": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus",
      "source": "TIKR",
-     "url": "https://www.tikr.com/blog/bloom-energy-is-up-28-in-a-month-is-spacexs-4-3-gw-permit-filing-really-that-good?ref=yahoofinance&tlnk=yf-261230-97crq24p",
-     "published": "2026-12-30T12:16+00:00",
+     "url": "https://www.tikr.com/blog/texass-governor-elect-vows-to-block-data-center-permits-thats-a-risk-for-spacexs-24-billion-starbase-campus?ref=yahoofinance&tlnk=yf-261231-662jm8wp",
+     "published": "2026-12-31T18:36+00:00",
      "tight": 0,
      "ease": 0,
      "friction": 1
+    },
+    {
+     "title": "Why Vertiv Can Price Its Way Past Copper Duties",
+     "source": "Trefis",
+     "url": "https://www.trefis.com/stock/vrt/articles/640786/why-vertiv-can-price-its-way-past-copper-duties/2026-12-31",
+     "published": "2026-12-31T15:50+00:00",
+     "tight": 1,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "Caterpillar Buyers Are “Getting Data Centers for Free Now.” Its $78 Billion Backlog Makes the Case",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/caterpillar-buyers-are-getting-data-centers-for-free-now-its-78-billion-backlog-makes-the-case?ref=yahoofinance&tlnk=yf-261231-p7rffvg8",
+     "published": "2026-12-31T14:10+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+     "source": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-back-spcx-shop-and-ant-gev-panw-pep-draw-downgrades/cN3G6h1RaXr",
+     "published": "2026-12-31T08:02+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 1
+    },
+    {
+     "title": "Sterling Infrastructure Is Down 11% in 2026 While Caterpillar 4%: Which Is the Better Buy?",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/sterling-infrastructure-is-down-11-in-2026-while-caterpillar-4-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-v6rhx3p6",
+     "published": "2026-12-31T01:50+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 0
     }
    ]
   },
   {
    "key": "power_generation",
    "name": "ייצור חשמל",
-   "items7": 212,
+   "items7": 245,
    "tight7": 4,
    "ease7": 0,
-   "friction7": 3,
+   "friction7": 4,
    "net7": 4,
    "net_prev7": 2,
    "trend": 2,
-   "tight30": 26,
+   "tight30": 25,
    "ease30": 10,
    "headlines": [
+    {
+     "title": "Vistra Is Down 14% in a Year. What Will It Take to Get VST Stock Back to $160?",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/vistra-is-down-14-in-a-year-what-will-it-take-to-get-vst-stock-back-to-160?ref=yahoofinance&tlnk=yf-261231-hc4jqccq",
+     "published": "2026-12-31T00:20+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 1
+    },
     {
      "title": "Data centers on the ballot in front of De Soto city council",
      "source": "FOX4KC.com",
@@ -610,100 +619,100 @@
      "tight": 2,
      "ease": 0,
      "friction": 0
-    },
-    {
-     "title": "Forget NuScale: BWX Technologies Is the Smarter Nuclear Stock to Buy for 2027",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/27/forget-nuscale-bwx-technologies-is-the-smarter-nuclear-stock-to-buy-for-2027/",
-     "published": "2026-12-27T22:50+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 0
     }
    ]
   },
   {
    "key": "datacenter_reits",
    "name": "נדל\"ן ופיתוח דאטה-סנטרים",
-   "items7": 202,
+   "items7": 226,
    "tight7": 3,
    "ease7": 0,
-   "friction7": 69,
+   "friction7": 66,
    "net7": 3,
-   "net_prev7": 4,
-   "trend": -1,
+   "net_prev7": 5,
+   "trend": -2,
    "tight30": 14,
    "ease30": 2,
    "headlines": [
     {
-     "title": "Assembly approves one-year data center moratorium",
-     "source": "KCAW",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWjhnQkI1cFZsRVRVUVNQcVJvem1lM1N3R3B5TlpDQl9tcy1LbjlXbzZNYlVIQ0ZLR1BOaW1USnotZk5WaW4zZm5RSEhIS1VaTHpfR0NjMHZuTE5PSGRNamxaOXV2WXl2d2FoUUlXdllRckEwOTdyZC1HT2hoRElTSC12ZnZsanJJcnc?oc=5",
-     "published": "2026-12-31T00:56+00:00",
+     "title": "Helena approves six-month data center moratorium, questions remain over previous research",
+     "source": "WBMA",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1IzR3diZV93WjcxbHlnOV9HZGFoRHZza3lBSE9QenVqWWVOdzRVOWVRdWFlOFZOWm1GV0NnNjNKaGRKZEZxMU9lWjRMd0xNTldVdnNTZl94ak50a2lDemdNc0pITmFqb2FjUEI5LUIzYUN3aVVGUHRJZTBfblJLQWQyM1N3Vk00NGE2U1poVHpQWGVaUjNCWmxHSUxoX3BGMVItUmFZSjUzckRBcG9IdG13Q1J2czlzTkhz?oc=5",
+     "published": "2026-12-31T23:21+00:00",
      "tight": 0,
      "ease": 0,
      "friction": 1
     },
     {
-     "title": "Benton Township plans six-month data center moratorium",
-     "source": "WNDU",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0xLU2xyaTBxMjFQTzJHc3l3T2ZuWlZEa29fSEhUVTlfTWNZZGpnSmdsb2gxNGx5VW9tY3hkTDZYLXJBMVViTmg4ak5NZkEwTUlEODIxQUdsMG9rV001am1sMmNLWnF2S0VKYVhjblJSYUJrZ0ZEVFN3ZEVQNjRBclVESjdFd0lnNmNQWG05Q2dTV1VyZGhjUw?oc=5",
-     "published": "2026-12-30T23:58+00:00",
+     "title": "Camas to host data center workshops after passing 182-day moratorium",
+     "source": "Twin Falls Times-News",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1hYcUJRaGVVbFl4Uk5LTl9qQzB3YXplVWhuMEJLdGJ2eHdrWTB5V1FpUHU5UkIzaTJEVUtWZFNXeWRSeThmdFZodUw1TW96OVVtM0gtUmlGMmd3MDNEaVc1ZThYSV85dTVtMGZUT1M2M0U4STRmR1pmQTFZV2ZsYkc2VklZRnNfaHUzNw?oc=5",
+     "published": "2026-12-31T23:00+00:00",
      "tight": 0,
      "ease": 0,
      "friction": 1
     },
     {
-     "title": "Loudon County data center moratorium in jeopardy despite reported health risks",
-     "source": "WATE 6 On Your Side",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEM5ZEoxM2Q3NXI3Y2ZCcS00MldVSWVMTHV3bHAtUThZS0Q4RG9DcHRwb2dZM0Zza1lUUmtiZWVBZkxTU2Z3MlhzTXg4V1FuVEdRREg0UnAwX1Rra21uSm1iV1ZXVlo0V19XdlhHbHhiSEs5b0trSkIxWDQ5S1Vxd244RFdqV1RHd283UHljVHB0b3V0MjhGVWFMX3JsX2V4YVJvQVloUnhFRUNGMTZhdHpYaTM2QQ?oc=5",
-     "published": "2026-12-30T23:35+00:00",
+     "title": "About three dozen Iowa counties have or have had data center moratoriums",
+     "source": "Radio Iowa",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KNmVEVWlTcnY5UG5mS0pYUlZSaGpSMTEwNFN2Q2JNQ2FoUlQwenJWREhFYWNoYk1RbWJRWjgyZGpHbVN4Um9lMUVUOA?oc=5",
+     "published": "2026-12-31T19:02+00:00",
      "tight": 0,
      "ease": 0,
      "friction": 1
     },
     {
-     "title": "Bronzeville Data Center Project Awaits Chicago Zoning Vote",
-     "source": "Hoodline",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOay0xNnFzMEVCcWpVa2pqcEQxOWJmRnpWM2VNNVRqZExVLUpPYzdENF9MckhyTUlkVGRyVndIQlRTSF8tVGVDVkpJTEpTdGkwN0NNY0J5WlJOQ0dTOTk4VVZoNDh5ekpFWDdNOFM0WDYwQnNKTVRXQVBDMFRDX1RQOWw4dWdYdXBWUWVqTXRXYXE5ZkFyUjJPTU9lVk1qdUxfOGVqeUNvcEJPZW5fOW5n?oc=5",
-     "published": "2026-12-30T20:03+00:00",
+     "title": "Solar moratorium ended; data center moratorium still in place as work continues on county zoning regulations",
+     "source": "KVOE",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTTJVUUZQcUI0TF83blZSeE5uWG5PZW1BRHZUeVY4UXNsMFB6UTB5aFlCRFhOd1ZIa3VDdklDdXJEbFVVRG1mR2NfZU5ySjQ4alJIbGZ6RHp3MGptU3ZNYWd5b09CSEhOWmlsRG4yb3Vzdjd5ZkdOQl9BNU96RkxDaFJmbW9adjdVem9vYTNnY290OE9WcFM0VVl0MzNMTmZzN1hHbDdzWU51WTdMR3pFVmxGSzhZaG9NR05xMXNNTHdaVFBWRWRra0J6cnZSVXRDTHc?oc=5",
+     "published": "2026-12-31T16:16+00:00",
      "tight": 0,
      "ease": 0,
      "friction": 1
     },
     {
-     "title": "AI’s Build-Out Is “a Credit Problem, Not the Underlying Rate Problem.” Oracle and Meta Holders Should Watch Spreads",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/ais-build-out-is-a-credit-problem-not-the-underlying-rate-problem-oracle-and-meta-holders-should-watch-spreads?ref=yahoofinance&tlnk=yf-261230-p8744586",
-     "published": "2026-12-30T18:54+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 1
-    },
-    {
-     "title": "Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/applied-digital-is-down-59-in-2026-while-hut-8-is-up-10-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-5vqhrvr3",
-     "published": "2026-12-30T17:51+00:00",
+     "title": "‘I Have Considerable Skin in the Game,’ Says TeraWulf CEO Paul Prager After Selling 500,000 Shares. The Stock Is Down 18% in a Month",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/31/i-have-considerable-skin-in-the-game-says-terawulf-ceo-paul-prager-after-selling-500000-shares-the-stock-is-down-18-in-a-month/",
+     "published": "2026-12-31T14:51+00:00",
      "tight": 0,
      "ease": 0,
      "friction": 0
+    },
+    {
+     "title": "Data center plans boomed in Kentucky in 2026. So did the backlash | Exclusive",
+     "source": "The Courier-Journal",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaDlqcFBGMEthZW94R2N6UXg4ZGtaak1JUG1iTWZ6TndfVnY4emFjLWJfMWxNckU4eUxXalVVUlhfQUZ3U0JkdUZYTFQwd3hILW01bGJ3NEFGbEVacUZxanhOc1JqZ01QektoaERUbGtMeG1VcEhJMGFsWXdxNFpCN0IzRjk5RHpiSGJuaEp6TDNZcDRldjdBYm81Y0ZQUzdmb0MxNmlCaTVnRXk5TWZBX09BU1Jwa2FSejZWMy1oVTVjNmJuQ3pfclA1RkJranFGOXhjaElPbXVnRC1MM1FF?oc=5",
+     "published": "2026-12-31T10:01+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 1
     }
    ]
   },
   {
    "key": "hyperscalers",
    "name": "ענקיות הענן",
-   "items7": 227,
+   "items7": 237,
    "tight7": 2,
    "ease7": 2,
-   "friction7": 3,
+   "friction7": 2,
    "net7": 0,
-   "net_prev7": 4,
-   "trend": -4,
+   "net_prev7": 3,
+   "trend": -3,
    "tight30": 17,
    "ease30": 6,
    "headlines": [
+    {
+     "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-jalapeno-chips-cerebras-is-the-real-loser?ref=yahoofinance&tlnk=yf-261231-fc9h37fx",
+     "published": "2026-12-31T15:16+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 0
+    },
     {
      "title": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
      "source": "TIKR",
@@ -748,81 +757,72 @@
      "tight": 0,
      "ease": 1,
      "friction": 0
-    },
-    {
-     "title": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr",
-     "published": "2026-12-29T00:50+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
     }
    ]
   },
   {
    "key": "neoclouds",
    "name": "ענן AI עצמאי",
-   "items7": 221,
+   "items7": 233,
    "tight7": 5,
-   "ease7": 3,
-   "friction7": 7,
-   "net7": 2,
+   "ease7": 4,
+   "friction7": 10,
+   "net7": 1,
    "net_prev7": 1,
-   "trend": 1,
-   "tight30": 42,
-   "ease30": 29,
+   "trend": 0,
+   "tight30": 40,
+   "ease30": 28,
    "headlines": [
+    {
+     "title": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus",
+     "source": "TIKR",
+     "url": "https://www.tikr.com/blog/texass-governor-elect-vows-to-block-data-center-permits-thats-a-risk-for-spacexs-24-billion-starbase-campus?ref=yahoofinance&tlnk=yf-261231-662jm8wp",
+     "published": "2026-12-31T18:36+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 1
+    },
+    {
+     "title": "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet",
+     "source": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0JMUWI5a083MmVQVm9TRWlud05CTmxySVhoUHM4Mk0ySGVsNnNjU2IyQWQ2VnhLbU9Dc2o4SHAtY09Bc0dFNXpGQy1wRVRCRHpDSkJJRDlEdE1BV2hLTTdzeUJ2QlIxYWxOMTYtZWFQTGRvc2ROLWYydE5aZmwtOU9BZFhmY0V6YVF4NWVZbm9MekJycWU0RjhXbGhJdHhvSzFn?oc=5",
+     "published": "2026-12-31T15:11+00:00",
+     "tight": 0,
+     "ease": 1,
+     "friction": 0
+    },
+    {
+     "title": "‘I Have Considerable Skin in the Game,’ Says TeraWulf CEO Paul Prager After Selling 500,000 Shares. The Stock Is Down 18% in a Month",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/31/i-have-considerable-skin-in-the-game-says-terawulf-ceo-paul-prager-after-selling-500000-shares-the-stock-is-down-18-in-a-month/",
+     "published": "2026-12-31T14:51+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "Core Scientific (CORZ) Is Part Of A $23 Billion Data Center Debt Need",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTJuUzc1Q1NHQlktT0dPYU1EUExnRThULXFqT1dKcGJVYTVIaTRvX0lTNFpQMldCb2pUdmJucno1RmpXZ1BDSHRhSWNJa3hPVUFPbWQ5ejF1MW55UW9iRkxqRFZzanhyVGstTXM1bnJETmQ2ZXJxdUtCTmprSjk3WklMU21JdklUWmpJOHdaU0FZdnVTbUthXw?oc=5",
+     "published": "2026-12-31T12:09+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
+     "source": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB",
+     "published": "2026-12-31T02:49+00:00",
+     "tight": 0,
+     "ease": 0,
+     "friction": 1
+    },
     {
      "title": "AI’s Build-Out Is “a Credit Problem, Not the Underlying Rate Problem.” Oracle and Meta Holders Should Watch Spreads",
      "source": "TIKR",
      "url": "https://www.tikr.com/blog/ais-build-out-is-a-credit-problem-not-the-underlying-rate-problem-oracle-and-meta-holders-should-watch-spreads?ref=yahoofinance&tlnk=yf-261230-p8744586",
      "published": "2026-12-30T18:54+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 1
-    },
-    {
-     "title": "Is Cantor Fitzgerald Wrong to Give Up on Nebius? Wall Street Still Sees $218",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/nebius-stock-downgrade-cantor-fitzgerald?ref=yahoofinance&tlnk=yf-261230-rqvjqjm3",
-     "published": "2026-12-30T15:53+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 1
-    },
-    {
-     "title": "Nvidia and neoclouds: AI infrastructure financing risks",
-     "source": "KarloBag.eu",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWRPZDNZT29GelBlS0xVd25yYl9yNzlra2xGNlZUdEZwdFR5UHQwY2xWTEhtOHFxLW1YNGRfRXlmSW5QVnZLUFllNXpCelExS2lWTHl2R3dkXzhKelpRdnJTbThFcFhPNFBqc0YtbU1RRkNGSWNuSGtDZGNscDV0NmRtcmxRMmVuclpsZ1FSU2I1TzliUXJOSGFHZUlOd2ktQ1I4SWI0WTc2WFpCTHRJN3Vnd0YzR3BCMjhveEZn?oc=5",
-     "published": "2026-12-30T13:26+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 1
-    },
-    {
-     "title": "Why Crypto Stock Core Scientific Could Be a Big Winner in 2027",
-     "source": "Zacks",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/why-crypto-stock-core-scientific-122900496.html",
-     "published": "2026-12-30T12:29+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Forget CoreWeave: Galaxy Digital Has More to Gain From the Takeover Case",
-     "source": "TIKR",
-     "url": "https://www.tikr.com/blog/forget-coreweave-galaxy-digital-has-more-to-gain-from-the-takeover-case?ref=yahoofinance&tlnk=yf-261230-g9x7hgqf",
-     "published": "2026-12-30T12:20+00:00",
-     "tight": 0,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Hyperscale Data gets permit, eyes $100M financing for Michigan data center",
-     "source": "StreetInsider",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdUtkZWdNX3VwNWxLV3NjbUZReHNvQXB6eWpZeWZibkZtYzdmeHRzdngtYmZWMmpLT2ViUV9JZGRydXdVaTNLY0hCc0pvTHlicEhMNGpPdFZTeUtzUlZ1akJ2WURJbERTc1BPbUVid2dTcFZ3MmhuSS1weVNHeklvajVwMi1uSldRTkVka2lqdzVwZkxFdDU4Y3NxTHpLbUNIbExTaUx3TFZvX2tVQUZGWEVGcFFIWUJFTV80RVQ1ODhwSVhTR2JXbWNJT0dRakJ5aDNr?oc=5",
-     "published": "2026-12-30T11:33+00:00",
      "tight": 0,
      "ease": 0,
      "friction": 1
@@ -832,7 +832,7 @@
   {
    "key": "software",
    "name": "תוכנה ופלטפורמות AI",
-   "items7": 65,
+   "items7": 74,
    "tight7": 1,
    "ease7": 1,
    "friction7": 1,
@@ -901,13 +901,13 @@
   {
    "key": "analog_power",
    "name": "שבבים אנלוגיים וחשמל (מעקב)",
-   "items7": 77,
-   "tight7": 5,
-   "ease7": 2,
+   "items7": 74,
+   "tight7": 3,
+   "ease7": 1,
    "friction7": 0,
-   "net7": 3,
-   "net_prev7": 10,
-   "trend": -7,
+   "net7": 2,
+   "net_prev7": 8,
+   "trend": -6,
    "tight30": 37,
    "ease30": 5,
    "headlines": [
@@ -970,16 +970,34 @@
   {
    "key": "edge_devices",
    "name": "מעבדים ומכשירי קצה (מעקב)",
-   "items7": 118,
+   "items7": 138,
    "tight7": 11,
-   "ease7": 5,
+   "ease7": 9,
    "friction7": 0,
-   "net7": 6,
-   "net_prev7": 1,
-   "trend": 5,
-   "tight30": 49,
-   "ease30": 19,
+   "net7": 2,
+   "net_prev7": 0,
+   "trend": 2,
+   "tight30": 48,
+   "ease30": 22,
    "headlines": [
+    {
+     "title": "Memory Prices Fall as PC Demand Weakens",
+     "source": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5weWRlUEN3LWlmZlRlNi1Ld2hxMTc1dk8wcmc5V1BoQTFDYWdPVHRycEtieWVLNkdtWnk3cFdFVW44R1p2ZGZnNDMwMnVTb3FBTzNIbTgxZTJKcHJnVHktMnlzdi1wakU?oc=5",
+     "published": "2026-12-31T15:44+00:00",
+     "tight": 0,
+     "ease": 2,
+     "friction": 0
+    },
+    {
+     "title": "DDR5 Prices Fall 9.8% as NAND Market Faces Further Declines",
+     "source": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ubHFnWTNzZW41WVFBTnV6NGhTYmRoVVV4LWF5U1hQZ3Q0dXVuMFlrcll1dWVfREVTbWxjd3JBRWVRNGU1U1RCdHJhRzRmOG1pX1F1MF9HNzRXWFhRV3g4ZFctUmxmcmV1cEE?oc=5",
+     "published": "2026-12-31T15:40+00:00",
+     "tight": 0,
+     "ease": 1,
+     "friction": 0
+    },
     {
      "title": "Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?",
      "source": "TIKR",
@@ -987,6 +1005,15 @@
      "published": "2026-12-30T21:36+00:00",
      "tight": 2,
      "ease": 0,
+     "friction": 0
+    },
+    {
+     "title": "ASUS, Acer, and MSI Are Sitting on PC Inventory as Demand Softens",
+     "source": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdXZ6STdTVkh4UEJfQlcxWl9Lam9KWGFhdUFHeXVKVy1iVFJyTl9hUm1qYlpZTXk3cHpEemc2X3JzZDZEam40MmQyZTNxVHgyX0lZRVh0c3lxdTduZGx4aWYtb19nNUZvOG9DblQ3VnVJdFVDeVhHMVh0a3JUZ0dhZWxUTWVUTEptZGxDaGIxNmc4QTFkb0dUUXRJci1wQTZSTWxfQWJ2cjE5eXFiNzUzZWVDTkNLLTJEZHVKZWNLLXBWbG95Mnc?oc=5",
+     "published": "2026-12-30T18:44+00:00",
+     "tight": 0,
+     "ease": 1,
      "friction": 0
     },
     {
@@ -1005,33 +1032,6 @@
      "published": "2026-12-30T12:10+00:00",
      "tight": 1,
      "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "2026 Gaming Hardware Price Hikes: AI Memory Demand Hits Xbox, PlayStation, Switch 2 and PCs",
-     "source": "Windows Forum",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTUyX2JKVUtqZ2d1T0pETlItcmpBZUFGTXVWam94NW5HWmZYTnZWcnhURXgzak5MVjE1dnBqcXN4WmViQjlKeVNmZ21qVHhEbGY3YWQyeEM3bUxkWDVId29ueUJENVRkcjlFdWhiT3JPazN2bkZLMC02UnFRaDU2dHBSbVhWZVc5bUFkTG1ZSlllLXp0X3RQSF9qZnJUR2xjSEhFdmRCbk5nZFFKMG9reE9yckliVVFwVV9WUXQ4bmZIdklY?oc=5",
-     "published": "2026-12-30T11:39+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Intel (INTC) Stock Price Prediction: $57.86 holds above support as 2027 supply constraints and AI demand split the setup",
-     "source": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd0h2M2d2ZmlOakttVElDbHhVZnBsMVVsc0NPYmFObVZoNkJ2QkNpVzlYN1J5Y0htVmFwNndqT0ZoYTdBbjNyeDNXNnZIRVQ4UjU0czZHQzRCOWtEM29rLTl4VnlWUHl3ZWJFWjNwb0pQNHpNU3NTQzlUSGhHcnpTaWY4WTl0ekZ2U2RvbjlrczViT3VRcU84?oc=5",
-     "published": "2026-12-30T08:31+00:00",
-     "tight": 1,
-     "ease": 0,
-     "friction": 0
-    },
-    {
-     "title": "Memory Peak Theories Mount as NAND Prices Fall Next Quarter",
-     "source": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmNHVTR1Ni1TZFBUN2diS01UbERJMUFWUUVIZGZwSzRqbFBIU1p5SkQyaDk3X2VFZXNNbTBxclZyVGJHNW4yRHpITGZ6dVdfamJlYlBMQ0huZWNOUjJnTmFnUnNoQmpsYzBhVWJIbkFZQ3F3NHJMN0NYSzd3TFM5Z0d1RXZrR0pM?oc=5",
-     "published": "2026-12-30T01:20+00:00",
-     "tight": 0,
-     "ease": 1,
      "friction": 0
     }
    ]
@@ -1060,7 +1060,7 @@
    9,
    13,
    17,
-   0
+   2
   ],
   "design": [
    0,
@@ -1084,7 +1084,7 @@
    21,
    13,
    33,
-   9
+   11
   ],
   "memory": [
    36,
@@ -1096,7 +1096,7 @@
    5,
    54,
    21,
-   15
+   11
   ],
   "compute": [
    9,
@@ -1108,7 +1108,7 @@
    38,
    46,
    15,
-   18
+   21
   ],
   "networking": [
    7,
@@ -1120,7 +1120,7 @@
    10,
    6,
    3,
-   14
+   22
   ],
   "servers": [
    1,
@@ -1132,7 +1132,7 @@
    6,
    5,
    9,
-   6
+   4
   ],
   "power_equipment": [
    5,
@@ -1144,7 +1144,7 @@
    8,
    13,
    9,
-   1
+   3
   ],
   "power_generation": [
    0,
@@ -1192,7 +1192,7 @@
    5,
    7,
    0,
-   3
+   2
   ],
   "software": [
    0,
@@ -1228,7 +1228,7 @@
    11,
    7,
    2,
-   5
+   1
   ]
  },
  "heat_counts": {
@@ -1279,9 +1279,9 @@
     315
    ],
    [
+    5,
     3,
-    3,
-    162
+    195
    ]
   ],
   "design": [
@@ -1333,7 +1333,7 @@
    [
     2,
     0,
-    28
+    32
    ]
   ],
   "foundry": [
@@ -1383,9 +1383,9 @@
     247
    ],
    [
-    15,
-    6,
-    142
+    18,
+    7,
+    177
    ]
   ],
   "memory": [
@@ -1435,9 +1435,9 @@
     333
    ],
    [
-    38,
-    23,
-    215
+    48,
+    37,
+    278
    ]
   ],
   "compute": [
@@ -1487,9 +1487,9 @@
     398
    ],
    [
-    19,
-    1,
-    244
+    23,
+    2,
+    308
    ]
   ],
   "networking": [
@@ -1539,9 +1539,9 @@
     134
    ],
    [
-    16,
+    24,
     2,
-    77
+    108
    ]
   ],
   "servers": [
@@ -1592,8 +1592,8 @@
    ],
    [
     8,
-    2,
-    133
+    4,
+    168
    ]
   ],
   "power_equipment": [
@@ -1643,9 +1643,9 @@
     274
    ],
    [
-    4,
+    6,
     3,
-    146
+    193
    ]
   ],
   "power_generation": [
@@ -1697,7 +1697,7 @@
    [
     3,
     0,
-    153
+    204
    ]
   ],
   "datacenter_reits": [
@@ -1749,7 +1749,7 @@
    [
     2,
     0,
-    147
+    193
    ]
   ],
   "hyperscalers": [
@@ -1801,7 +1801,7 @@
    [
     2,
     2,
-    159
+    212
    ]
   ],
   "neoclouds": [
@@ -1852,8 +1852,8 @@
    ],
    [
     4,
-    1,
-    169
+    2,
+    209
    ]
   ],
   "software": [
@@ -1905,7 +1905,7 @@
    [
     0,
     1,
-    51
+    69
    ]
   ],
   "analog_power": [
@@ -1957,7 +1957,7 @@
    [
     3,
     1,
-    46
+    60
    ]
   ],
   "edge_devices": [
@@ -2008,16 +2008,16 @@
    ],
    [
     10,
-    5,
-    85
+    9,
+    114
    ]
   ]
  },
  "stocks": {
   "000660.KS": {
-   "items": 4,
-   "tight": 1,
-   "ease": 0,
+   "items": 6,
+   "tight": 2,
+   "ease": 1,
    "friction": 0
   },
   "005930.KS": {
@@ -2040,24 +2040,24 @@
   },
   "8035.T": {
    "items": 2,
-   "tight": 1,
+   "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "AAOI": {
-   "items": 10,
+   "items": 15,
    "tight": 2,
    "ease": 1,
    "friction": 0
   },
   "ADI": {
-   "items": 7,
+   "items": 9,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "ALAB": {
-   "items": 12,
+   "items": 14,
    "tight": 1,
    "ease": 0,
    "friction": 0
@@ -2075,19 +2075,19 @@
    "friction": 0
   },
   "AMKR": {
-   "items": 2,
+   "items": 1,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "AMZN": {
-   "items": 42,
+   "items": 41,
    "tight": 0,
    "ease": 0,
-   "friction": 1
+   "friction": 0
   },
   "ANET": {
-   "items": 23,
+   "items": 26,
    "tight": 3,
    "ease": 0,
    "friction": 0
@@ -2099,21 +2099,21 @@
    "friction": 0
   },
   "APLD": {
-   "items": 23,
+   "items": 28,
    "tight": 1,
    "ease": 0,
    "friction": 1
   },
   "ARM": {
-   "items": 16,
-   "tight": 1,
+   "items": 14,
+   "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "ASML": {
-   "items": 36,
-   "tight": 3,
-   "ease": 1,
+   "items": 37,
+   "tight": 2,
+   "ease": 0,
    "friction": 0
   },
   "ASX": {
@@ -2124,39 +2124,39 @@
   },
   "AVGO": {
    "items": 40,
-   "tight": 1,
+   "tight": 3,
    "ease": 0,
    "friction": 0
   },
   "BE": {
-   "items": 26,
+   "items": 33,
    "tight": 0,
    "ease": 1,
-   "friction": 1
+   "friction": 3
   },
   "CAMT": {
-   "items": 3,
+   "items": 2,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "CCJ": {
-   "items": 4,
+   "items": 3,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "CDNS": {
-   "items": 8,
+   "items": 9,
    "tight": 1,
    "ease": 0,
    "friction": 0
   },
   "CEG": {
-   "items": 12,
+   "items": 15,
    "tight": 0,
    "ease": 0,
-   "friction": 0
+   "friction": 1
   },
   "CIEN": {
    "items": 4,
@@ -2165,7 +2165,7 @@
    "friction": 0
   },
   "CLS": {
-   "items": 8,
+   "items": 11,
    "tight": 1,
    "ease": 0,
    "friction": 0
@@ -2177,25 +2177,25 @@
    "friction": 0
   },
   "CRDO": {
-   "items": 12,
-   "tight": 1,
+   "items": 17,
+   "tight": 2,
    "ease": 1,
    "friction": 0
   },
   "CRWV": {
-   "items": 37,
+   "items": 42,
    "tight": 2,
    "ease": 0,
-   "friction": 1
+   "friction": 2
   },
   "DELL": {
-   "items": 33,
+   "items": 39,
    "tight": 2,
    "ease": 0,
    "friction": 1
   },
   "DLR": {
-   "items": 7,
+   "items": 9,
    "tight": 0,
    "ease": 0,
    "friction": 0
@@ -2207,43 +2207,43 @@
    "friction": 0
   },
   "EQIX": {
-   "items": 7,
+   "items": 9,
    "tight": 2,
    "ease": 0,
    "friction": 0
   },
   "ETN": {
-   "items": 15,
-   "tight": 0,
+   "items": 19,
+   "tight": 1,
    "ease": 0,
    "friction": 0
   },
   "FN": {
-   "items": 5,
+   "items": 7,
    "tight": 1,
    "ease": 0,
    "friction": 0
   },
   "GEV": {
-   "items": 28,
+   "items": 32,
    "tight": 2,
    "ease": 1,
-   "friction": 3
+   "friction": 4
   },
   "GLW": {
-   "items": 9,
-   "tight": 0,
+   "items": 11,
+   "tight": 1,
    "ease": 0,
    "friction": 1
   },
   "GOOGL": {
-   "items": 41,
+   "items": 43,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "HPE": {
-   "items": 27,
+   "items": 31,
    "tight": 1,
    "ease": 1,
    "friction": 0
@@ -2255,16 +2255,16 @@
    "friction": 0
   },
   "INTC": {
-   "items": 33,
+   "items": 41,
    "tight": 0,
-   "ease": 2,
+   "ease": 3,
    "friction": 0
   },
   "IREN": {
-   "items": 24,
+   "items": 31,
    "tight": 2,
    "ease": 0,
-   "friction": 1
+   "friction": 2
   },
   "IRM": {
    "items": 3,
@@ -2273,7 +2273,7 @@
    "friction": 0
   },
   "JBL": {
-   "items": 8,
+   "items": 11,
    "tight": 1,
    "ease": 0,
    "friction": 0
@@ -2285,79 +2285,73 @@
    "friction": 0
   },
   "LITE": {
-   "items": 25,
-   "tight": 2,
+   "items": 29,
+   "tight": 3,
    "ease": 2,
    "friction": 1
   },
   "LRCX": {
-   "items": 28,
+   "items": 32,
    "tight": 1,
    "ease": 3,
    "friction": 0
   },
   "MCHP": {
-   "items": 4,
+   "items": 5,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "META": {
-   "items": 39,
+   "items": 40,
    "tight": 0,
    "ease": 1,
    "friction": 1
   },
-  "MOD": {
-   "items": 1,
-   "tight": 0,
-   "ease": 0,
-   "friction": 0
-  },
   "MPWR": {
-   "items": 4,
+   "items": 5,
    "tight": 1,
    "ease": 0,
    "friction": 0
   },
   "MRVL": {
-   "items": 36,
-   "tight": 3,
+   "items": 40,
+   "tight": 4,
    "ease": 1,
    "friction": 0
   },
   "MSFT": {
-   "items": 40,
+   "items": 41,
    "tight": 2,
    "ease": 0,
    "friction": 1
   },
   "MU": {
-   "items": 59,
-   "tight": 13,
+   "items": 60,
+   "tight": 12,
    "ease": 3,
    "friction": 0
   },
   "NBIS": {
-   "items": 31,
+   "items": 30,
    "tight": 3,
    "ease": 0,
    "friction": 1
   },
   "NOW": {
-   "items": 28,
+   "items": 32,
    "tight": 0,
    "ease": 1,
    "friction": 0
   },
   "NRG": {
-   "items": 11,
+   "items": 21,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "NVDA": {
-   "items": 48,
+   "items": 52,
    "tight": 4,
    "ease": 1,
    "friction": 0
@@ -2369,13 +2363,13 @@
    "friction": 0
   },
   "NVT": {
-   "items": 4,
-   "tight": 1,
+   "items": 7,
+   "tight": 2,
    "ease": 0,
    "friction": 1
   },
   "NXPI": {
-   "items": 3,
+   "items": 5,
    "tight": 0,
    "ease": 0,
    "friction": 0
@@ -2384,16 +2378,16 @@
    "items": 18,
    "tight": 0,
    "ease": 0,
-   "friction": 0
+   "friction": 1
   },
   "ON": {
-   "items": 8,
+   "items": 7,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "ONTO": {
-   "items": 2,
+   "items": 3,
    "tight": 0,
    "ease": 0,
    "friction": 0
@@ -2405,49 +2399,49 @@
    "friction": 0
   },
   "PLTR": {
-   "items": 38,
+   "items": 42,
    "tight": 1,
    "ease": 0,
    "friction": 1
   },
   "POWL": {
-   "items": 9,
+   "items": 7,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "PWR": {
-   "items": 9,
-   "tight": 0,
+   "items": 15,
+   "tight": 1,
    "ease": 0,
    "friction": 0
   },
   "QCOM": {
-   "items": 22,
+   "items": 30,
    "tight": 3,
    "ease": 0,
    "friction": 0
   },
   "SMCI": {
-   "items": 28,
+   "items": 32,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "SMR": {
-   "items": 17,
+   "items": 16,
    "tight": 0,
    "ease": 0,
    "friction": 0
   },
   "SNDK": {
-   "items": 40,
+   "items": 43,
    "tight": 4,
    "ease": 2,
    "friction": 0
   },
   "SNPS": {
-   "items": 13,
+   "items": 16,
    "tight": 1,
    "ease": 0,
    "friction": 0
@@ -2459,8 +2453,8 @@
    "friction": 0
   },
   "STX": {
-   "items": 26,
-   "tight": 1,
+   "items": 27,
+   "tight": 2,
    "ease": 2,
    "friction": 0
   },
@@ -2478,12 +2472,12 @@
   },
   "TER": {
    "items": 10,
-   "tight": 0,
+   "tight": 1,
    "ease": 0,
    "friction": 0
   },
   "TLN": {
-   "items": 1,
+   "items": 3,
    "tight": 0,
    "ease": 0,
    "friction": 0
@@ -2495,28 +2489,28 @@
    "friction": 0
   },
   "TSM": {
-   "items": 46,
-   "tight": 14,
+   "items": 50,
+   "tight": 16,
    "ease": 1,
    "friction": 0
   },
   "TXN": {
-   "items": 15,
+   "items": 14,
    "tight": 0,
-   "ease": 1,
+   "ease": 0,
    "friction": 0
   },
   "VRT": {
-   "items": 25,
-   "tight": 1,
+   "items": 29,
+   "tight": 2,
    "ease": 1,
    "friction": 1
   },
   "VST": {
-   "items": 15,
+   "items": 20,
    "tight": 2,
    "ease": 0,
-   "friction": 0
+   "friction": 1
   },
   "WDC": {
    "items": 29,
@@ -2530,30 +2524,30 @@
    "name": "TeraWulf",
    "ticker": "WULF",
    "layer": "neoclouds",
-   "mentions30": 48,
+   "mentions30": 50,
    "tight30": 0,
    "ease30": 0,
    "mentions7": 3,
    "headline": {
-    "title": "TeraWulf Is Down 66% From Its June High. What Will It Take to Get Back to $29?",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0FfTkNtZUNJaWVQMU5sbnpMRTFYVE5ZOEl3N2YtUzRadXZzWHIxN1UwQmd0bk5QUzdjbWpmWFd3Ql9YY3o1UDM5QTdGRDIwQTFQWk9hYVVTLU5iZ0dObmlqNUVPLWU4aDJldTBxLWpLZ3dpc01lZEhXTXNXcFJSWGVELWc1UXdmU1JnMHBjSVVLVEVhRXByM09qYkQyeFdYc25V?oc=5",
+    "title": "SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWjFlbC1lUkNJNzZDRi10MmJvSVQ2RlNVVU5wajhORElLemFQamlLVkgxdi1Gd1JVWEFvNW1QYzZGc2JSNlpLNERqMl9PUWtuSzRGMWNHNUZXNW5renpZd3QyMU9IWHZRenlLNXdsXzZUUWxkOFVnTHE4NlZ5bFZuZmx4aHozNlZLYXNnNjgwXzdYaHdlYmtvZ1hsc3k4eUhzb2dDS2pXMzZyRHVKdTZTWWlITHZWRnpYS21SLXlTNU5jUzFpanhMQV9uOGM?oc=5",
     "source": "TIKR.com",
-    "published": "2026-12-30T16:00+00:00"
+    "published": "2026-12-31T15:27+00:00"
    }
   },
   {
    "name": "Caterpillar",
    "ticker": "CAT",
    "layer": "power_equipment",
-   "mentions30": 35,
+   "mentions30": 36,
    "tight30": 0,
    "ease30": 1,
-   "mentions7": 3,
+   "mentions7": 5,
    "headline": {
-    "title": "Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050?",
-    "url": "https://www.tikr.com/blog/caterpillar-is-down-45-from-its-june-high-what-will-it-take-to-get-back-to-1050?ref=yahoofinance&tlnk=yf-261229-g5x4mxxq",
+    "title": "Caterpillar Buyers Are “Getting Data Centers for Free Now.” Its $78 Billion Backlog Makes the Case",
+    "url": "https://www.tikr.com/blog/caterpillar-buyers-are-getting-data-centers-for-free-now-its-78-billion-backlog-makes-the-case?ref=yahoofinance&tlnk=yf-261231-p7rffvg8",
     "source": "TIKR",
-    "published": "2026-12-29T16:36+00:00"
+    "published": "2026-12-31T14:10+00:00"
    }
   },
   {
@@ -2565,17 +2559,32 @@
    "ease30": 0,
    "mentions7": 6,
    "headline": {
-    "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
-    "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html",
-    "source": "Simply Wall St.",
-    "published": "2026-12-31T00:09+00:00"
+    "title": "Is Cisco Stock Priced Right Against Its Peers?",
+    "url": "https://www.trefis.com/stock/csco/articles/640657/is-cisco-stock-priced-right-against-its-peers/2026-12-31",
+    "source": "Trefis",
+    "published": "2026-12-31T12:05+00:00"
+   }
+  },
+  {
+   "name": "Cerebras",
+   "ticker": null,
+   "layer": "compute",
+   "mentions30": 23,
+   "tight30": 2,
+   "ease30": 0,
+   "mentions7": 2,
+   "headline": {
+    "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser",
+    "url": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-jalapeno-chips-cerebras-is-the-real-loser?ref=yahoofinance&tlnk=yf-261231-fc9h37fx",
+    "source": "TIKR",
+    "published": "2026-12-31T15:16+00:00"
    }
   },
   {
    "name": "Trane",
    "ticker": "TT",
    "layer": "power_equipment",
-   "mentions30": 25,
+   "mentions30": 23,
    "tight30": 0,
    "ease30": 0,
    "mentions7": 2,
@@ -2587,48 +2596,18 @@
    }
   },
   {
-   "name": "Cerebras",
-   "ticker": null,
-   "layer": "compute",
-   "mentions30": 23,
-   "tight30": 2,
-   "ease30": 0,
-   "mentions7": 1,
-   "headline": {
-    "title": "Cerebras Stock's Biggest Risk Is Its OpenAI Delay",
-    "url": "https://www.trefis.com/stock/cbrs/articles/638982/cerebras-stock-s-biggest-risk-is-its-openai-delay/2026-12-28",
-    "source": "Trefis",
-    "published": "2026-12-28T14:05+00:00"
-   }
-  },
-  {
    "name": "Comfort Systems",
    "ticker": "FIX",
    "layer": "power_equipment",
    "mentions30": 20,
    "tight30": 2,
    "ease30": 1,
-   "mentions7": 2,
+   "mentions7": 3,
    "headline": {
-    "title": "Comfort Systems Is Up 25% in 2026 but 44% Off Its May High: Take Profits, or Buy More?",
-    "url": "https://www.tikr.com/blog/comfort-systems-is-up-27-in-2026-but-43-off-its-may-high-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-6q4p4943",
-    "source": "TIKR",
-    "published": "2026-12-30T17:42+00:00"
-   }
-  },
-  {
-   "name": "Argan",
-   "ticker": "AGX",
-   "layer": "power_generation",
-   "mentions30": 15,
-   "tight30": 0,
-   "ease30": 0,
-   "mentions7": 0,
-   "headline": {
-    "title": "Argan Stock In Focus After $300 Million Buyback And Dividend Confirmation",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR1NsUEdmNlJLSGV2eDg3RUtDbUZxNXI1QnlzbV9VZU1iMXRJd01fc2lYczF1alAydDhDeU8xY3ZweEswc21jWmlnSnEwZVp3QXpVNjRKb1NDRzdvLXNfTVdvNUhSWDRWWGRiM2trOERZUUJ2cG5pMk5MZ1pUOWtvZ0EwSW1JNUY0TzFGOHJjems0dkNLQnp6UTlCdkhvMVlOWjFrb2UxWGdiWElQNTkwX3I4M1VvbE13b2N0Q2QxY2g4ZUHSAcgBQVVfeXFMT2tDSHJsMjZzOGVIaG1mSC1KMERFTHlaLVJVVy0xdGRET1dmSGszYWxnUkd2aWNKazRHTW1TTGNaa2xPakRScUJSeHhuREVnLXVUU1kzeFZYb0YtN3lrVlhiZkpuckNzM2VlbkNXS3RPWlhudzVLTk9RVmhuOWZCeWFQWDZzZzN4cmdCNVpCcmxIekx4WXZ3MWU0WjVFVV9nckF5WkU2dXZzUHZnaDdxb0owSE9QYVBTNGg0MmxGNTk1Zm0xbjdzVEc?oc=5",
-    "source": "Simply Wall St",
-    "published": "2026-12-22T13:11+00:00"
+    "title": "Comfort Systems USA, Inc. (GEM) News — EURONEXT:1FIX",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95SE5VWDRHZkUyQ1hQS244QnhrQjhNVTRyX0czcXVBUUdxU1BjcENRZWhCcldVVEMxSzlleWRpSWozSkdYY2gyd2k3S0tuMWFZcnhBdjZ1RkdVdmNwZml1eXRPTW1UZw?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-31T06:02+00:00"
    }
   },
   {
@@ -2647,18 +2626,33 @@
    }
   },
   {
+   "name": "Argan",
+   "ticker": "AGX",
+   "layer": "power_generation",
+   "mentions30": 14,
+   "tight30": 0,
+   "ease30": 0,
+   "mentions7": 0,
+   "headline": {
+    "title": "Argan Stock In Focus After $300 Million Buyback And Dividend Confirmation",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR1NsUEdmNlJLSGV2eDg3RUtDbUZxNXI1QnlzbV9VZU1iMXRJd01fc2lYczF1alAydDhDeU8xY3ZweEswc21jWmlnSnEwZVp3QXpVNjRKb1NDRzdvLXNfTVdvNUhSWDRWWGRiM2trOERZUUJ2cG5pMk5MZ1pUOWtvZ0EwSW1JNUY0TzFGOHJjems0dkNLQnp6UTlCdkhvMVlOWjFrb2UxWGdiWElQNTkwX3I4M1VvbE13b2N0Q2QxY2g4ZUHSAcgBQVVfeXFMT2tDSHJsMjZzOGVIaG1mSC1KMERFTHlaLVJVVy0xdGRET1dmSGszYWxnUkd2aWNKazRHTW1TTGNaa2xPakRScUJSeHhuREVnLXVUU1kzeFZYb0YtN3lrVlhiZkpuckNzM2VlbkNXS3RPWlhudzVLTk9RVmhuOWZCeWFQWDZzZzN4cmdCNVpCcmxIekx4WXZ3MWU0WjVFVV9nckF5WkU2dXZzUHZnaDdxb0owSE9QYVBTNGg0MmxGNTk1Zm0xbjdzVEc?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-22T13:11+00:00"
+   }
+  },
+  {
    "name": "Core Scientific",
    "ticker": "CORZ",
    "layer": "neoclouds",
    "mentions30": 12,
    "tight30": 0,
    "ease30": 0,
-   "mentions7": 2,
+   "mentions7": 3,
    "headline": {
-    "title": "Why Crypto Stock Core Scientific Could Be a Big Winner in 2027",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/why-crypto-stock-core-scientific-122900496.html",
-    "source": "Zacks",
-    "published": "2026-12-30T12:29+00:00"
+    "title": "Core Scientific (CORZ) Is Part Of A $23 Billion Data Center Debt Need",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTJuUzc1Q1NHQlktT0dPYU1EUExnRThULXFqT1dKcGJVYTVIaTRvX0lTNFpQMldCb2pUdmJucno1RmpXZ1BDSHRhSWNJa3hPVUFPbWQ5ejF1MW55UW9iRkxqRFZzanhyVGstTXM1bnJETmQ2ZXJxdUtCTmprSjk3WklMU21JdklUWmpJOHdaU0FZdnVTbUthXw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-31T12:09+00:00"
    }
   },
   {
@@ -2670,17 +2664,32 @@
    "ease30": 0,
    "mentions7": 2,
    "headline": {
-    "title": "Ken Fisher and 6 Other Big Funds Sold Sterling Infrastructure Last Quarter, While 5 Bought. Who’s Right?",
-    "url": "https://www.tikr.com/blog/ken-fisher-and-6-other-big-funds-sold-sterling-infrastructure-last-quarter-while-5-bought-whos-right?ref=yahoofinance&tlnk=yf-261230-63q383x6",
+    "title": "Sterling Infrastructure Is Down 11% in 2026 While Caterpillar 4%: Which Is the Better Buy?",
+    "url": "https://www.tikr.com/blog/sterling-infrastructure-is-down-11-in-2026-while-caterpillar-4-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-v6rhx3p6",
     "source": "TIKR",
-    "published": "2026-12-30T10:41+00:00"
+    "published": "2026-12-31T01:50+00:00"
+   }
+  },
+  {
+   "name": "BWX Technologies",
+   "ticker": "BWXT",
+   "layer": "power_generation",
+   "mentions30": 11,
+   "tight30": 0,
+   "ease30": 0,
+   "mentions7": 3,
+   "headline": {
+    "title": "BWX Technologies (BWXT) Bets On Nearly 4x More TRISO Fuel Capacity",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR0p3S2V6SmktNXhxWXp0Y0RzdEZ2M1JuSEVVQVhSd3loOWVxQUZ6U1MtQmhRUWItOU9LdjViU0NLajA1U2V0b3N6LWtNNWlxWThrVmlDSnM4dzlmdDdwM3U0bXpkc2pyX3hzcGpjYXh3d1c0ZnVZM1k0c1BzbDVfT1VOekJIanJfLU40S0FqcVNpeF8t?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-31T12:10+00:00"
    }
   },
   {
    "name": "Navitas",
    "ticker": "NVTS",
    "layer": "power_equipment",
-   "mentions30": 11,
+   "mentions30": 10,
    "tight30": 0,
    "ease30": 0,
    "mentions7": 2,
@@ -2689,51 +2698,6 @@
     "url": "https://www.tikr.com/blog/navitas-semiconductor-is-down-18-in-2026-while-arm-is-up-56-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-ccxh46qh",
     "source": "TIKR",
     "published": "2026-12-30T19:07+00:00"
-   }
-  },
-  {
-   "name": "Hut 8",
-   "ticker": "HUT",
-   "layer": "neoclouds",
-   "mentions30": 11,
-   "tight30": 0,
-   "ease30": 0,
-   "mentions7": 1,
-   "headline": {
-    "title": "Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?",
-    "url": "https://www.tikr.com/blog/applied-digital-is-down-59-in-2026-while-hut-8-is-up-10-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-5vqhrvr3",
-    "source": "TIKR",
-    "published": "2026-12-30T17:51+00:00"
-   }
-  },
-  {
-   "name": "NetApp",
-   "ticker": "NTAP",
-   "layer": "memory",
-   "mentions30": 10,
-   "tight30": 0,
-   "ease30": 0,
-   "mentions7": 2,
-   "headline": {
-    "title": "NetApp Is Up 93% in 2026: Take Profits, or Buy More?",
-    "url": "https://www.tikr.com/blog/netapp-is-up-87-in-2026-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-869fw7rh",
-    "source": "TIKR",
-    "published": "2026-12-30T17:50+00:00"
-   }
-  },
-  {
-   "name": "BWX Technologies",
-   "ticker": "BWXT",
-   "layer": "power_generation",
-   "mentions30": 10,
-   "tight30": 0,
-   "ease30": 0,
-   "mentions7": 2,
-   "headline": {
-    "title": "BWX Technologies has an $8.6 billion backlog; R...",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85YlNnZHBhMkxORnpUQTdrOGxPRmJsUjNRaEhpVm9Pd0ZWVVRaWVJDd0NUNi1NclVaZHh6VVRMb09zQnB2TnVqLWg3eTZhcDUzQnZnbUhuQVgxY0FIWXlSUlUxczJDczF0STFvV1JOOGVUaDc2NS1DWnRySlAyX3c?oc=5",
-    "source": "Pluang",
-    "published": "2026-12-27T22:56+00:00"
    }
   },
   {
@@ -2750,15 +2714,45 @@
     "source": "Seeking Alpha",
     "published": "2026-12-30T13:00+00:00"
    }
+  },
+  {
+   "name": "Hut 8",
+   "ticker": "HUT",
+   "layer": "neoclouds",
+   "mentions30": 9,
+   "tight30": 0,
+   "ease30": 0,
+   "mentions7": 1,
+   "headline": {
+    "title": "Applied Digital Is Down 59% in 2026 While Hut 8 Is Up 10%: Which Is the Better Buy?",
+    "url": "https://www.tikr.com/blog/applied-digital-is-down-59-in-2026-while-hut-8-is-up-10-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-5vqhrvr3",
+    "source": "TIKR",
+    "published": "2026-12-30T17:51+00:00"
+   }
+  },
+  {
+   "name": "Galaxy Digital",
+   "ticker": "GLXY",
+   "layer": "neoclouds",
+   "mentions30": 8,
+   "tight30": 0,
+   "ease30": 0,
+   "mentions7": 1,
+   "headline": {
+    "title": "Forget CoreWeave: Galaxy Digital Has More to Gain From the Takeover Case",
+    "url": "https://www.tikr.com/blog/forget-coreweave-galaxy-digital-has-more-to-gain-from-the-takeover-case?ref=yahoofinance&tlnk=yf-261230-g9x7hgqf",
+    "source": "TIKR",
+    "published": "2026-12-30T12:20+00:00"
+   }
   }
  ],
- "generated_utc": "2026-12-31T02:54:00+00:00",
+ "generated_utc": "2027-01-01T03:00:11+00:00",
  "sources_ok": {
-  "google": 165,
+  "google": 163,
   "yahoo": 80
  },
  "sources_failed": {
-  "google": 0,
+  "google": 2,
   "yahoo": 0
  }
 }

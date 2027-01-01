@@ -1,10 +1,15 @@
 {
- "signal_date": "2026-12-30",
- "generated_utc": "2026-12-31T02:57:45+00:00",
+ "signal_date": "2026-12-31",
+ "generated_utc": "2027-01-01T03:04:23+00:00",
  "regime": "red",
  "rebalance_band": 0.05,
- "mode": "hold",
- "targets": {},
+ "mode": "rebalance",
+ "targets": {
+  "PLTR": 0.075
+ },
  "exits": [],
- "layer_of": {}
+ "layer_of": {
+  "PLTR": "software"
+ },
+ "current_weights": {}
 }
